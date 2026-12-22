@@ -1,0 +1,180 @@
+\section{Excluding intermediate powers}\label{mixed}
+Assume $I\ne\{1\}$ in \eqref{lower}. Here $i_0\ge3$ ($i_0\ge4$ if $p=2$), $\ell\ge Q+1\ge9$ and $u\le(\ell-i_0)/L_{i_0}<\ell/3$. In particular $L_Q a<tu/(t-1)<\ell/2$. We need simultaneous control of the abscissa powers and of the dependence of the coefficients on $Y$. All statements in this section concern the polynomials before scaling, except where a constant normalization at a chosen slope is specified.
+
+\subsection{Relations on the nodes}
+For brevity write $\mathcal P$ for the following vector space over $k(Y)$. Its elements have the form
+\[
+ P_0(T)+\sum_{i\in I} X^i P_i(T),\quad
+ \deg_X P\le\ell,\quad \deg_T P_i\le L_i a\quad(i\in I).
+\]
+It contains $G$ and its Hasse derivatives in $Y$. Put $f_i=C_i$ divided by its leading coefficient in $T$. In the next lemma proportionality refers to a nonzero constant independent of $T$.
+
+\begin{lemma}\label{sloperel}
+For every $i\in I$, $f_i$ belongs to $k(Y^Q)[T]$. There are relations on all nodes
+\begin{equation}\label{lowerrelations}
+ C_i S^i=\lambda_i C S+P_i^*,\qquad
+ \lambda_i\in k(Y)^\times,\quad P_i^*\in\mathcal P .
+\end{equation}
+They are regular at every good slope $d$. There, for each nonzero offset $h$ on a nonsingleton,
+\begin{equation}\label{offseti}
+ h^{i-1}C_i(T,d)=\lambda_i(d) C(T,d).
+\end{equation}
+If $C_i(T,d)$ is nonzero as a polynomial, then $\lambda_i(d)\ne0$ and
+$C_i(T,d)^{t-1}$ is proportional to $C(T,d)^{ti-1}$.
+\end{lemma}
+\begin{proof}
+Comparing orders $2\le l<Q$ along a node gives
+\begin{equation}\label{orderl}
+ \sum_{\substack{i\in I\\i\le l}} C_i^{[l-i]} S^i
+      =\alpha_l(Y) C S+B_l,\qquad B_l\in\mathcal P .
+\end{equation}
+Indeed express the order-$l$ derivatives of $F,J$ by the same linear combination of their first derivatives and their values, possible by $W\ne0$. The order-one term of $G$ along a node is $G_Y+C S$ and $T$ is fixed through order $Q-1$.
+
+Whenever \eqref{lowerrelations} has been obtained, its right side cannot have a pole at a good $d$. Otherwise multiply by the least power of $Y-d$ clearing the poles and specialize. The resulting nontrivial relation is linear in $S$ with linear coefficient a scalar multiple of $C(T,d)$. A nonsingleton forces that scalar to vanish by \eqref{ratio}. The constant part, of $X$-degree at most $\ell$, vanishes on more than $\ell$ projections by \eqref{budget}, impossible. Subtraction at a nonsingleton now gives \eqref{offseti}. Whenever $C_i(T,d)$ survives, it is nonzero at some nonsingleton by the same count. Thus $\lambda_i(d)\ne0$, and such a $d$ exists.
+
+Taking the product of the differences in $C_i=\lambda_i C w^{i-1}$ over the $t-1$ possible $w$ as in \eqref{normeq} gives a polynomial in $T$ of degree at most $(ti-1)a\le tu/p<te-1$. At each nonsingleton it has at least $m_z-1$ zeros counted with multiplicity. Here the lifts are in $T-z^Q$. Thus the product vanishes identically, giving the asserted proportionality. Differentiating it yields $C_{i,T} C-C_i C_T=0$ at $d$, also true when $C_i(T,d)$ is zero as a polynomial. The $Y$-degree is below $2e<g$. Hence, as soon as \eqref{lowerrelations} is proved for $i$,
+\begin{equation}\label{logT}
+ C_i/C\in k(T^p,Y).
+\end{equation}
+
+\topic{Induction on the powers of $p$}
+At $i=1$ the relation is tautological and $f_1\in k(Y^p)[T]$ by \eqref{xy}. Take $q=p,p^2,\ldots,Q/p$ in turn. Assume the relations hold for the indices below $q$ and $f_i\in k(Y^q)[T]$ there. In \eqref{orderl} at $l=q$ the lower derivatives are scalar multiples over $k(Y)$ of $C_i$. This gives \eqref{lowerrelations} for $q$ when present, including \eqref{logT}. We must place all $f_i$ for $i\le q$ in $k(Y^{pq})[T]$.
+
+Run through $i=1,p,\ldots,q/p$, including absent indices. At the start of each step all present indices below $i$ have already been placed over $Y^{pq}$, and $f_q$, if present, uses $Y^i$ (initially automatic). Use \eqref{orderl} at $l=q+i<pq$. For indices $j<i$ the derivative order is below $pq$, and for $i<j<q$ it is below $q$. All these terms are scalar multiples of $C_j S^j$. Use \eqref{lowerrelations} for every term after multiplying first by $C_i C_q$ with absent factors omitted. This gives a linear relation on every node, including nodes on which a denominator vanishes. Its coefficient degrees are at most $3\ell-2\le t\ell-2$ since we use at most two denominators, each of degree at most $\ell-1$. The linear coefficient vanishes by Lemma~\ref{linear}. After division by $C$ and the cleared factors we have
+\begin{equation}\label{logY}
+ \lambda_i C_i^{[q]}/C_i+\lambda_q C_q^{[i]}/C_q\in k(Y)
+\end{equation}
+with absent terms omitted. Replacing $C_i,C_q$ by $f_i,f_q$ changes these quotients only by scalars, since the lower positive derivatives of the normalized polynomials vanish.
+
+The two resulting quotients are ordinary logarithmic derivatives in $Y^q$ and $Y^i$, respectively. If both terms occur, $f_q^{[i]}/f_q\in k(T^p,Y)$ by \eqref{logT} and the fact that $f_1$ uses $Y^q$, with $i<q$. The first quotient also uses only $T^p$ by \eqref{logY}. As a rational function over $k(Y^q)$ it is regular at infinity and has only simple poles at irreducible polynomials of $k(Y^q)[T]$, by logarithmically differentiating a factorization. Its reduced monic denominator has zero $T$-derivative, since the quotient does. Thus over $k(Y^i)$ this denominator becomes a $p$-th power, since $q/i\ge p$ and $k$ is perfect. Coprimality with the numerator persists by B\'ezout's identity. No pole can cancel against the second logarithmic derivative, whose poles over $k(Y^i)$ are at most simple. A further extension to $k(Y)$ multiplies both orders at a common pole by the same ramification index. The $\lambda$ factors are scalars in $T$ and do not change orders.
+
+Consequently both quotients are constant in $T$. With just one term this follows directly. The leading coefficient one forces each such logarithmic derivative to vanish. Thus $f_i$ now uses $Y^{pq}$ and $f_q$ uses $Y^{pi}$. After this loop all indices below $q$ have reached $Y^{pq}$, while $f_q$ itself has reached $Y^q$.
+
+\topic{The last step for $q$}
+If $q$ is absent the step is complete. For odd $p$ use \eqref{orderl} at $l=2q<pq$. The only term still requiring treatment is $C_q^{[q]}S^q$. Multiplying by $C_q$, reducing by \eqref{lowerrelations} and applying Lemma~\ref{linear} as above gives $C_q^{[q]}/C_q\in k(Y)$. Thus $f_q$ uses $Y^{pq}$.
+
+Let $p=2$. Now $q\ge4$ since $G_2=0$. Set $b_0=\gcd(t-1,q-1)$. By \eqref{stronggood} with $b=4$, $g\ge te+1-(e-1)/2$. At least
+\[
+ g_*\ge g-(e-q)>(t-3/2)e
+\]
+good slopes retain $C_q(T,d)\ne0$. At any nonsingleton on these slopes, $C_q(z^Q,d)\ne0$ by \eqref{offseti} since $\lambda_q(d)$ and $C(z^Q,d)$ are nonzero. If $b_0=1$, the ratios of nonzero offsets on each such slope must be one by \eqref{offseti} and \eqref{ratio}. Every occupied parallel therefore has at most two points. Also $u\le\ell/L_{i_0}<e/4$ since $i_0\ge4$, so $c-g_*+u<2e$. Lemma~\ref{pairing} gives $G=XG_1$, contradicting the nonzero term $X^q C_q(T,Y)$ in \eqref{lower}.
+
+If $b_0>1$, then $b_0\ge3$. Remove the $Y$-contents of $C_q$ and $C$ to give primitive polynomials $A,B_0$. They lie respectively in $k[Y^q,T]$ and $k[Y^{2q},T]$ by the normalization just proved. Indeed clear denominators in the smaller rings and take the primitive parts there. Their coefficients still have no common factor over $k[Y]$ by B\'ezout's identity. Put $Z=Y^q$, $m_1=(t-1)/b_0$, $m_2=(tq-1)/b_0$. At each of the $g_*$ slopes both specializations are nonzero by construction and \eqref{ratio}. The polynomials $A^{m_1},B_0^{m_2}$ there are proportional, since the $b_0$-th power of their quotient is constant in $T$. Every two-by-two minor of their coefficient vectors has $Z$-degree at most
+\[
+ (tq+t-2)e/(b_0q)<5te/12 < g_* .
+\]
+These minors vanish identically since $d\mapsto d^q$ is injective. After making the two polynomials monic this says $f_q^{m_1}=f_1^{m_2}$. Differentiate in $Z$. The right side uses only $Z^2$ and $m_1$ is odd, giving $f_q\in k(Y^{2q})[T]$. This completes the induction.
+\end{proof}
+
+\topic{The next two orders}
+At order $Q$ the new term is $G_Q S^Q$, where
+\[
+ G_Q=(U_0)_T+\sum_{i\in I}X^i C_{i,T}.
+\]
+At order $Q+1$ there are also $(\partial_Y G_Q) S^Q$ and $G_{Q+1}S^{Q+1}=C_T S^{Q+1}$. All the lower terms can be reduced as in \eqref{orderl} using Lemma~\ref{sloperel}, except $C^{[Q]} S$. Hence on every node we have
+\begin{equation}\label{twoorders}
+ G_Q S^Q=\lambda C S+P,\qquad
+ (C_T S+V_1)S^Q+b_1 S+W_0=0 .
+\end{equation}
+Here $P,V_1,W_0\in\mathcal P$, $\lambda\in k(Y)$, $V_1=\partial_YG_Q$ and $b_1$ is $C^{[Q]}$ plus a scalar multiple of $C$, of $T$-degree at most $a$. All are regular at good slopes. For $P,\lambda$ and for the scalar part of $b_1$ together with $W_0$ this follows by the same pole argument as in Lemma~\ref{sloperel}. If $C_T(T,d)\ne0$, then $\lambda(d)\ne0$, since otherwise the nonzero polynomial $G_Q(X,d)$ of degree at most $\ell$ would vanish at every nonsingleton.
+
+\subsection{Interpolation at a good slope}
+For powers of $p$ use the identity $\gcd(p^{a_i}-1)=p^{\gcd(a_i)}-1$. Let $s-1$ be the gcd of $t-1$ and all $i-1$ for $i\in I$. Put $r-1=\gcd(s-1,Q-1)$. Thus $2\le r\le s\le t$, all members of $I$ and $t$ are powers of $s$, and $Q,s$ are powers of $r$.
+
+Choose a good $d$ retaining the $T$-degree of $C$ and keeping $C_T$ nonzero. Retain also some nonzero $C_i$ sufficient to generate the gcd defining $s-1$ together with $t-1$. These require at most $\fl{\log_2 v_p(t)}$ indices, since every strict decrease of the gcd of the exponents at least halves it. When $r<s$, keep the full $X$-degree $\ell$ of $G$ too. Each condition excludes fewer than $e$ slopes. For $t$ prime only the first two are needed, with $g>2e$. For $t=4$ at most three are needed, since $s=2$ implies $r=s$ and $s=4$ needs no generators. Here $g>3e$. For $t\ge8$ use $3+\fl{\log_2 v_p(t)}\le t-2$ and \eqref{good}.
+
+Normalize $F(d)=1$. All polynomials in the rest of the section are evaluated at $d$. At every nonsingleton with $T=z^Q$ and every nonzero offset $h$, we have
+\begin{equation}\label{offsets}
+ h^{s-1}=1/J_s(T),\qquad h^{Q-1}G_Q(z,d)=\lambda C,\qquad
+ J_s^{t-1}\ \text{proportional to}\ C^{t(s-1)} .
+\end{equation}
+Indeed use a B\'ezout combination of the selected $i-1$ and $t-1$ in \eqref{offseti} and \eqref{ratio} to express $h^{1-s}$ rationally in $T$. None of the selected $C_i$ vanish at the nonsingletons. Their power identities in Lemma~\ref{sloperel} give the last proportionality as an identity, forcing $J_s$ to be polynomial. The middle equality follows by subtraction in \eqref{twoorders}. Thus all ratios of nonzero offsets are in $\F_r$, each $m_z\le r$, and there are at least $(te-1)/(r-1)$ nonsingletons.
+
+\topic{Polynomial representatives}
+Every element of $\mathcal P$, including $G_Q$, has a representative on the projections which is polynomial in $T$ of degree at most
+\begin{equation}\label{liftbound}
+ B_*=\frac{t\ell}{r}+L_{Q/r}a .
+\end{equation}
+For powers $i$ of $r$ below $Q$ solve downwards using $z=G(z,d)^t$,
+\[
+ z^i=U_0^{ti}+\sum_{l\in I}C_l^{ti} z^{til}.
+\]
+When $til\ge Q$, replace the last power by $T^{til/Q}$, giving degree at most $ti\ell/Q\le t\ell/r$ by $Q\deg_T C_l+l\le\ell$. The same bound holds for $U_0^{ti}$. When $til<Q$ one adds at most $tiL_l a=(L_{til}-L_i)a$ to the degree of the representative for $z^{til}$. Thus that for $z^i$ has degree at most $B_*-L_i a$, proving \eqref{liftbound}. Denote the representative of $G_Q$ by $D$.
+
+\begin{lemma}\label{lifted}
+As polynomials in $T$, $D^{t-1}$ and $C^{tQ-1}$ are proportional.
+\end{lemma}
+\begin{proof}
+If $r=s$, \eqref{offsets} gives $D=\lambda C J_s^{(Q-1)/(s-1)}$ identically. Both sides have degree below $(te-1)/(s-1)$ by \eqref{liftbound} and
+\[
+ L_Q a <\ell/2,\qquad (s-1)L_{Q/s} a<L_Q a,\qquad
+ (s-1)L_Q a<t\ell/2 .
+\]
+Indeed $(s-1)B_*<t\ell-t\ell/s+\ell/2\le t\ell-\ell/2$. This proves the lemma in this case.
+
+Suppose $r<s$. Write $Q=jR$ where $R$ is the largest power of $s$ below $Q$ and $1<j<s$. We have $R\ge s$ since $i_0$ exists. For $W_1=z^R$ we have $W_1^j=T$ and $W_1=\Gamma(T)=G(z,d)^{tR}$. This is a polynomial of degree exactly $t\ell/j$ in $T$ since $d$ retained the leading coefficient of $G$. In the downward substitution above take powers $i$ of $s$ strictly below $R$, separating the terminal value $W_1$. It gives
+\[
+ G_Q(z,d)=D_0(T)+D_1(T)W_1,\quad
+ \deg D_0\le\frac{t\ell}{js}+L_{R/s}a,\quad
+ \deg D_1\le L_R a-1 .
+\]
+Indeed terms with $til=R$ end in $W_1$, while larger ones satisfy $Q\mid sR\mid til$ since $j\mid s$ and cost at most $ti\ell/Q\le t\ell/(js)$. The coefficient of $W_1$ in $z^i$ has degree at most $(L_R-L_i)a$ by the same induction. Differentiating the original coefficients of $G$ in $T$ saves one in $\deg D_1$. If $R\in I$ its direct contribution to $D_1$ is $C_{R,T}$, of degree at most $L_R a-1$. Substituting $W_1=\Gamma$ gives exactly the earlier representative $D=D_0+D_1\Gamma$.
+
+Eliminating $h$ from \eqref{offsets} and splitting $s-1=(j-1)+j(s/j-1)$ gives
+\begin{equation}\label{folded}
+ D^{(j-1)/(r-1)}(D_0^j+T D_1^j)^{(s/j-1)/(r-1)}
+ =(\lambda C)^{(s-1)/(r-1)} J_s^{(Q-1)/(r-1)}.
+\end{equation}
+Indeed at a projection the second base on the left equals $D^j$. The equality holds identically. The right degree times $r-1$ is $(s-1)L_Qa<t\ell/2$. On the left
+\[
+ \deg D\le t\ell/j+L_Ra,\qquad
+ \deg(D_0^j+T D_1^j)\le j\big[t\ell/(js)+L_{R/s}a\big],
+\]
+since $(L_R-L_{R/s})a\le t\ell/(js)$ by $u\le\ell/L_{i_0}\le\ell/s$. Thus the left degree times $r-1$ is at most
+\[
+ t(1-1/s)\ell+\big[(j-1)L_R+(s-j)L_{R/s}\big]a<t\ell-\ell/2<te-1
+\]
+using $[(j-1)L_R+(s-j)L_{R/s}]\le L_Q$ and $L_Q a<\ell/2$. This proves the identity by the nonsingleton count.
+
+If $D_1\ne0$, then $\deg D\ge t\ell/j$ since $\deg D_0<t\ell/j$. The left degree times $r-1$ would be at least $t(1-1/j)\ell\ge t\ell/2$, impossible. Both bases on the left are nonzero by the projections. In the second base the two terms also have distinct residues modulo $j$. Thus $D_1=0$ and raising \eqref{folded} to eliminate $J_s$ gives the claimed proportionality.
+\end{proof}
+
+\subsection{The discriminant at pairs}
+The lemma gives $\deg D=L_Q a$. Another B\'ezout combination in \eqref{offsets} gives a polynomial $J_r$ with
+\[
+ h^{r-1}=1/J_r,\qquad J_r^{t-1}\ \text{proportional to}\ C^{t(r-1)} .
+\]
+Replace $P,V_1,W_0$ in \eqref{twoorders} by the representatives from \eqref{liftbound} and keep $b_1,C$ in $T$. Eliminating $S^Q$ gives at each projection the quadratic
+\[
+ A_2 S^2+A_1 S+A_0=0,\quad
+ \begin{aligned}
+ A_2&=\lambda C C_T,\\
+ A_1&=C_T P+\lambda C V_1+b_1D,\\
+ A_0&=V_1 P+W_0D.
+ \end{aligned}
+\]
+In particular $A_2\ne0$. We have $\deg A_2\le2a$, $\deg A_1\le B_*+a$ and $\deg A_0\le2B_*$ since $\deg D<\ell\le B_*$. Put
+\[
+ E_*=\begin{cases}
+ (A_1^2-4A_0 A_2)^{(r-1)/2},&p\text{ odd},\\
+ A_1^{r-1},&p=2 .
+ \end{cases}
+\]
+At each nonsingleton,
+\begin{equation}\label{pairfinal}
+ E_* J_r=A_2^{r-1}.
+\end{equation}
+If $A_2\ne0$ there, use the difference of the two roots. Otherwise the entire quadratic vanishes at the projection. At every parallel of size at least three the entire quadratic again vanishes, and the difference in \eqref{pairfinal} has order at least $r-1\ge m_z-1$.
+
+Both degrees are at most $(r-1)(B_*+a+ta/(t-1))<te-1$. For the strict bound it suffices that
+\[
+ (r-1)(L_{Q/r}+1+t/(t-1))a<t\ell/r-1 .
+\]
+For $r=t$ we have $Q\ge t^2$ and $i_0\ge t$, so the left side is $(Q+2t-2)a\le(1+2/t)\ell/(t+1)\le5\ell/12<\ell-1$. For $r<t$ we have $t\ge r^2$, $Q\ge r^2$, $u\le\ell/r$. The left side is at most
+\[
+ tu/(t-1)+r(1+t/(t-1))u/Q
+ \ \le\ 4\ell/(3r)+7\ell/(3r^2)\le5\ell/4<r\ell-1\le t\ell/r-1 .
+\]
+Thus \eqref{pairfinal} holds identically by \eqref{budget}.
+
+Choose a root of $C$ of multiplicity $m$ prime to $p$, possible since $C_T\ne0$. There $A_2$ has order $2m-1$, $A_1$ has order at least $m-1$ since $D$ has order $L_Q m$, and $A_0$ is regular. Hence $E_*$ has order at least $(r-1)(m-1)$, while $J_r$ has order $t(r-1)m/(t-1)$. Their sum is strictly greater than $(r-1)(2m-1)$, contradicting \eqref{pairfinal}. This excludes all intermediate powers.

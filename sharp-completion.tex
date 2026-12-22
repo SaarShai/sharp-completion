@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,xcolor,fancyhdr}
+\usepackage{hyperref}
+\geometry{left=23mm,right=23mm,top=23mm,bottom=25mm,headheight=15pt,headsep=10pt,footskip=29pt}
+\definecolor{deep}{RGB}{7,72,84}
+\definecolor{muted}{RGB}{61,85,97}
+\hypersetup{colorlinks=true,allcolors=deep,pdftitle={Completing finite point sets without new directions at the sharp bound},pdfauthor={Saar Shai}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}FINITE GEOMETRY\quad / \quad DIRECTION-PRESERVING COMPLETIONS}
+\fancyhead[R]{\sffamily\footnotesize\color{muted}20 DECEMBER 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{deep}WORKING PREPRINT\quad / \quad AI-ASSISTED, NOT HUMAN PEER-REVIEWED}
+\fancyfoot[R]{\sffamily\small\bfseries\color{deep}\thepage\ \thinspace / \thinspace\ \pageref*{last}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{.3pt}
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{1.8em}
+\setlength{\parskip}{1.5pt}
+\raggedbottom
+\clubpenalty=7000 \widowpenalty=7000
+\newtheoremstyle{quiet}{7pt}{5pt}{\itshape}{}{\bfseries\color{deep}}{.}{.45em}{}
+\theoremstyle{quiet}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbf F}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\aff}{\operatorname{aff}}
+\newcommand{\hx}[1]{\partial_X^{[#1]}}
+\newcommand{\hy}[1]{\partial_Y^{[#1]}}
+\newcommand{\hh}[1]{\mathcal D^{[#1]}_S}
+\newcommand{\D}{\mathcal D}
+\newcommand{\topic}[1]{\par\medskip\noindent{\color{deep}\bfseries #1.}\enspace}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\qs}{\mathcal Q}
+\numberwithin{equation}{section}
+\begin{document}
+\noindent{\color{deep}\LARGE\bfseries Completing finite point sets without new directions\\[3pt] at the sharp bound\par}
+\smallskip
+\noindent{\color{muted}\sffamily Saar Shai\quad$\cdot$\quad Working preprint\quad$\cdot$\quad December 2026}
+\par\medskip
+\noindent\textbf{Abstract.} Suppose $N$ noncollinear points in an affine space over a field determine $\delta$ directions. We prove that for $N\ge2\delta-2$ the largest extension preserving the directions is the affine span over a finite subfield. There is no restriction on how many points lie on an occupied parallel. For $N=2\delta-3$ we obtain the same conclusion with one explicit family of exceptions, each consisting of the origin and a multiplicative subgroup on each coordinate axis. The proof uses interpolation and the orders of contact of a polynomial at intersecting lines. Over a finite field we give a recognition algorithm based on ranks and at most $N$ candidate directions.
+
+\section{The completion problem}\label{problem}
+Let $U$ be a finite noncollinear subset of an affine space over a commutative field $E$. Its directions $\D$ are the one-dimensional $E$-spaces spanned by differences of distinct points. Put $N=|U|$, $\delta=|\D|$ and $c=\delta-1$. Let $V$ consist of $U$ and all points individually addable to $U$ without a new direction. For $H\le E^\times$ put
+\[
+ \mathcal M(H)=\{(0,0)\}\cup(H\times\{0\})\cup(\{0\}\times H).
+\]
+
+\begin{theorem}\label{main}
+If $N\ge 2c-1$, then $V$ is finite and is the unique largest extension of $U$ preserving its directions. Exactly one of the following holds.
+\begin{enumerate}
+\item There is a finite subfield $K\subseteq E$ with
+\[
+ V=\aff_K U,\qquad |K|=\min_{P\in V,\ d\in\D}|V\cap(P+d)|.
+\]
+\item We have $N=2c-1$ and $U=V$. In affine coordinates on a plane this set is $\mathcal M(H)$ for a multiplicative subgroup $H$ of order $c-1$ such that $H\cup\{0\}$ is not a subfield of $E$.
+\end{enumerate}
+In particular the first alternative always holds for $N\ge2c$.
+\end{theorem}
+
+\topic{Scope}
+Earlier work \cite{Shai} gives uniqueness for $N\ge\delta$ and the subfield conclusion under a uniform lower bound of three on the occupied line sizes in determined directions. Here even singletons and pairs are allowed. The field can be infinite, and in a finite plane the field order can be arbitrarily large compared with $N$. For bounds and extension questions on partial sets in finite planes see Fancsali, Sziklai and Tak\'ats \cite{FST}.
+
+\topic{Prior cases}
+For a full graph over $\F_q$, the bound $N\ge2c$ is equivalent to $\delta<(q+3)/2$. This case follows from Blokhuis et al., Ball and Sziklai \cite{BB,Ball,Sziklai}. For odd $q$, Csajb\'ok \cite{Csajbok} classifies equality at $(q+3)/2$, extending the prime-field case of Lov\'asz and Schrijver \cite{LS}. Sziklai \cite[Theorem 1]{Equality} classifies all noncollinear sets of $2c-1\le p$ points with $c+1$ directions in the prime plane. We discuss the overlap with his argument in Appendix~\ref{invertible}.
+
+\topic{Three directions}
+If $c=2$, normalize a triangle of $U$ to zero and the two standard basis vectors. It already determines all directions, so every extension lies in its plane. No further point lies on either axis. Off the axes, comparing joins to the three vertices leaves only $(1,1)$, possible exactly in characteristic two. Then $V=\aff_{\F_2} U=\F_2^2$. Otherwise $U=V=\mathcal M(\{1\})$. We assume $c\ge3$ below.
+
+\input{00-guide}
+\input{00-examples}
+\input{01-interpolation}
+\input{02-contact}
+\input{03-determinant}
+\input{04-odd}
+\input{05-prime}
+\input{06-three}
+\input{07-binary}
+\input{08-norm}
+\input{09-mixed}
+\input{10-pure}
+\input{11-matrix}
+\input{12-even}
+\input{13-projective}
+\input{14-planes}
+\input{14-consequences}
+\appendix
+\input{15-equality}
+\input{14-sources}
+\label{last}
+\end{document}

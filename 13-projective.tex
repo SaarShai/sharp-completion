@@ -1,0 +1,104 @@
+\section{Three projective values in odd characteristic}\label{projective}
+We finish the case $Q=t$ for odd $p$. We obtain two columns of polynomials for each of many nodes. Three distinct projective values of the first column will suffice. At zeros of a common matrix determinant the three columns become close to proportional in a way that forces a degree contradiction.
+
+\subsection{Polynomial normalization}
+We may take the original $W$ to have degree $2e-2$. Indeed take a missing $d$ with $W(d)\ne0$, substitute $Y=d+1/Y'$, $X=X'/Y'$ and multiply the triple by $Y'^e$. For the two columns $(F,-J)$ use the constant inverse matrix on $P^{[1/t]}$ for the change $(w,a)\mapsto(a,w+da)$. The new direction polynomial is $-Y'^{te+1}f(d+1/Y')$ before a constant rescaling. Hence the new $F$ has degree $e$. The Wronskian transforms up to sign by the factor $Y'^{2e-2}$, giving the required degree. All $X$-exponents are preserved.
+
+Choose a nonzero $X$-coefficient of the original $G_1$. Its finite zero orders are $0$ or $-1$ modulo $t$ by Section~\ref{detsect}. Let $L$ be the squarefree polynomial adding one zero at each order $-1$ modulo $t$, so $\deg L\le(e-1)/(t-1)$. Multiplying the original triple by $L$ gives a polynomial representation \eqref{coord} denoted by $M_*,u_*,C_*$. Indeed the normalizing coefficient times $L$ is a $t$-th power, and the scaled expressions in $1,Y$ over $k(Y^t)$ are now polynomials. The matrix $M_*$ is primitive over $k[Z]$, since a common zero would give a common factor of multiplicity at least $t$ in $LF,LJ$ whereas $F,J$ are coprime and $L$ is squarefree. Also $\det M_*(Y^t)=-L^2 W$. Since $t$ is odd, comparing degrees gives
+\[
+ e+\deg L=th+1,\qquad \deg_Z\det M_*=2h,\qquad h\le(e-1)/(t-1).
+\]
+All entries have total degree at most $h$ in $T,Z$.
+
+By Lemma~\ref{rho}, $\rho=1$. Differentiate \eqref{mt} in $Z$ and \eqref{mz} in $T$, use $\Gamma_T=C^t$ and $\Gamma_Z=B_0^t$, then subtract. After division by two we get
+\begin{equation}\label{cross}
+ m'u_T+B_0^t C_T=C^t(C_Z-\lambda C).
+\end{equation}
+Substitution into the $Z$ derivative of \eqref{mt} gives
+\[
+ m(u_{TZ}-\lambda u_T)+\Gamma(C_{TZ}-\lambda C_T)=0.
+\]
+The first term has $T$-degree at most $\ell/t-1<\ell$, so $C_{TZ}=\lambda C_T$. Divide $M_*,u_*,C_*$ by a nonzero $T$-coefficient $a(Z)$ of $(C_*)_T$. This sets $\lambda=0$. We claim all second partial derivatives of the normalized entries vanish.
+
+First $m u_{TZ}=0$ forces $u_{TZ}=0$ by clearing $a^2$, since the resulting column has $Z$-degree at most $2h-3<e$. Also $mM'=m'M$ gives $mM''=0$. Clearing $a^3$ gives degree at most $3h-4<e$ for $t\ge5$. If $t=3$, the entries of $M''$ use only $Z^3$ since third ordinary derivatives vanish, whereas the ratio of the entries of $m$ has nonzero derivative since $W\ne0$. Thus $M''=0$ in both cases. Differentiating \eqref{cross} in $Z$ gives $C_{ZZ}=0$, and \eqref{mz} then gives $m u_{ZZ}=0$, hence $u_{ZZ}=0$ by the same degree argument for $t\ge5$. For $t=3$ use that every $T$-coefficient of $u_{ZZ}$ lies in $k(Z^3)^2$ and the ratio of the entries of $m$ has nonzero derivative. Finally $(T-C/C_T)_T=0$ in Lemma~\ref{rho} gives $C_{TT}=0$, and differentiating \eqref{mt} in $T$ gives $m u_{TT}=0$, hence $u_{TT}=0$ by the degree bound after clearing $a$.
+
+Every normalized entry is therefore a linear combination of $1,T,Z$ over $k(T^p,Z^p)$ by expanding in the residue basis. At each zero of $a$ some entry of the primitive $M_*$ is a unit. Thus the order of $a$ is $0$ or $-1$ modulo $p$. Let $L_2$ be the squarefree polynomial adding one at the latter zeros, so $aL_2$ is a $p$-th power. Multiplying the normalized triple by $aL_2$ preserves $\lambda=0$ and the vanishing derivatives. From now on use
+\[
+ M=L_2 M_*,\qquad u=L_2 u_*,\qquad C=L_2 C_*,\qquad H=h+\deg L_2 .
+\]
+The entries are polynomials of total degree at most $H$, with $\deg\det M=2H$. We have $\deg L_2\le(h-1)/(p-1)$, so $H<e$. Put $b=t/p$ and write
+\[
+ u=u_0^{[p]}+Z u_1^{[p]}+T v^{[p]},\qquad
+ C=c_0^p+Z c_1^p+T g_0^p,\qquad r=(c_0,c_1)^{\mathsf T},
+\]
+with polynomial entries and $g_0\ne0$. Subtract $Z$ times \eqref{cross} from \eqref{mt}, then take $p$-th roots of the result and of \eqref{cross}. The two rows give
+\begin{equation}\label{rootmatrix}
+ M^{[b]}v+u^{[b]}g_0=C^b r .
+\end{equation}
+
+\subsection{Finding three distinct values}
+Use a subscript $P$ for evaluation at $(T_P,Z)$. Define columns over $k[Z]$ by
+\[
+ R_P=r_P+(g_0)_P P^{[b]},\qquad D_P=v_P+(g_0)_P P^{[1/p]} .
+\]
+Since $bp=t$, equations \eqref{matnode} and \eqref{rootmatrix} give
+\begin{equation}\label{columns}
+ C_P=(1,Z)R_P^{[p]},\qquad M^{[b]}D_P=C_P^b R_P .
+\end{equation}
+Discard nodes on which $g_0 C$ vanishes identically. At most $(\ell-1)/t+d_0$ are discarded, where $d_0=(\ell-1)/(tp)$ bounds the $T$-degrees of $r,g_0,v$. Indeed $\deg_T C\le(\ell-1)/t$, and the $T$-derivative of $u$ has degree at most $\ell/t-1$. On every retained node both columns are nonzero.
+
+A projective value of $R_P$ over $k(Z)$ is specified by a nonzero row $\alpha$ annihilating it, up to scale. Write $\beta=\alpha M^{[b]}$, $F_0=\alpha r/g_0$, $F_1=\beta v/g_0$. At every node of this value we have
+\begin{equation}\label{threevalues}
+ \alpha P^{[b]}=-F_0(T_P),\qquad
+ \beta^{[t]} P^{[b]}=-F_1(T_P)^t,\qquad
+ m^{[b]}P^{[b]}=\Gamma(T_P)^b .
+\end{equation}
+If the first two rows are independent, express the third as their linear combination. The resulting equation in $T$ is nontrivial, since $\Gamma^b$ has degree $b\ell>t d_0$ and the other expressions have common denominator $g_0^t$ with numerator degrees at most $td_0$. Thus this class contains at most $b\ell+td_0$ nodes.
+
+Suppose $\beta^{[t]}=\gamma\alpha$, with $\gamma\in k(Z)^\times$. Unless $F_1^t=\gamma F_0$ identically, there are at most $t d_0$ occurrences. In the exceptional identity case \eqref{rootmatrix} gives $\alpha u^{[b]}=C^b F_0-F_1$. Take the order-$b$ Hasse derivative in $T$. The left side gives $\alpha v^{[t]}=g_0^t F_0$ by the two exceptional identities. On the right $C^b F_0$ has the same derivative since $F_0$ is proportional to a $t$-th power in $T$ and $b<t$. Hence $\beta$ annihilates the column $\partial_T^{[b]}(v/g_0)$.
+
+This last column is nonzero. There are more than $e$ good $d$ for which $C_T$ survives in the present normalization since a nonzero $T$-coefficient has $Z$-degree at most $H-1<e$ and $g>2e$. Survival ensures that the polynomial scaling is a unit and that the original $C_T$ survives. By Lemma~\ref{rho} choose such a $d$ with $v_0'\ne0$. Rescale by a constant for $F(d)=1$, leaving $v/g_0$ unchanged. The scalar $v_0$ of \eqref{scalars} then satisfies
+\[
+ v_0^t=-(1,d)u_T/C_T=-(1,d)(v/g_0)^{[p]}
+ \qquad (Z=d^t).
+\]
+Taking $p$-th roots and using $\partial_T^{[b]}(v_0^b)=(v_0')^b\ne0$ proves the assertion. Thus there is at most one exceptional projective value.
+
+Even for that value, a $b$-th root of the second equation of \eqref{threevalues} gives $\beta^{[p]}P=-F_1^p$. If the row is proportional to $m$, comparison with $mP=\Gamma$ gives a nontrivial equation by degree. Otherwise the two rows express $X=(1,Y)P$ as a rational function of $T$ at every such node, with numerator and denominator degrees at most $\ell+p d_0$ and denominator degree at most $p d_0$. Substitution of $T=X^t$ gives a nonzero polynomial since $X$ is not rational in $X^t$. Its degree is at most $t(\ell+p d_0)$, an upper bound for the exceptional class in either case.
+
+If only two projective values occurred, counting the discarded nodes and allowing one exceptional class gives
+\[
+ n\le(\ell-1)/t+d_0+t(\ell+p d_0)+b\ell+t d_0<2t\ell-1 .
+\]
+Indeed the middle expression equals $(t+b)\ell+(1/t+1/(tp)+1+1/p)(\ell-1)$, with $1/t+1/(tp)+1+1/p\le16/9<t-b$. This contradicts $n\ge2te-1$. Choose three retained nodes of distinct projective values.
+
+\subsection{The local determinant inequality}
+For these nodes write $R_i,D_i,C_i$ for the evaluated columns and coefficients. Fix a finite place of $k(Z)$, using local notation with uniformizer $\pi$, and set
+\[
+ d=\ord\det M_*,\qquad s=\ord L_2\in\{0,1\},\qquad
+ a_{ij}=\ord\det(R_i,R_j).
+\]
+Write $\ord C_i=p u_i+\epsilon_i$ with $u_i$ the minimum of the two entry orders of $R_i$ and $\epsilon_i\in\{0,1\}$. Indeed after removal of the common factor from $R_i$, the value of $(1,Z)R_i^{[p]}$ for the reduced column is a unit or has a simple zero, by differentiation. If $\epsilon_i=\epsilon_j=1$ the two reduced columns are proportional in the residue field. Consequently
+\begin{equation}\label{simpleord}
+ a_{ij}\ge u_i+u_j+\epsilon_i\epsilon_j .
+\end{equation}
+When $s=1$, all three $u_i$ are at least one. In fact $v$ and $g_0$ are divisible by $L_2$, since their $p$-th powers are the $T$ derivatives of $u,C$ and $L_2$ is squarefree in $Z$. Hence the left side of the second equation of \eqref{columns} has order at least $b+1$, while $u_i=0$ would give order at most $b$ on the right.
+
+Primitivity of $M_*$ gives invertible left and right changes of basis over the local ring taking $M_*^{[b]}$ to $\operatorname{diag}(1,\pi^{bd})$. Apply the common left change of basis to each reduced $R_i$. By \eqref{columns} the second entry now has order at least
+\[
+ bd-x_i,\qquad x_i=b(pu_i+\epsilon_i-s)+u_i .
+\]
+Indeed $M^{[b]}=L_2^b M_*^{[b]}$ and the changed $D_i$ remains integral. Taking the determinant of two columns uses at least the minimum of their second-entry orders. Since $bd-x_i=b(d+s-(p+1)u_i-\epsilon_i)+(b-1)u_i$, combining with \eqref{simpleord} gives
+\[
+ a_{ij}\ge u_i+u_j+
+ \max\!\left(\epsilon_i\epsilon_j,\,
+ d+s-\max\big((p+1)u_i+\epsilon_i,(p+1)u_j+\epsilon_j\big)\right).
+\]
+
+In the last bound we only need the factor $b\ge1$ when the second argument of the maximum is positive, since the first is nonnegative. Order the pairs $(u_i,\epsilon_i)$ lexicographically and let $A_*=a_{12}+a_{13}+a_{23}$. For $s=0$ we have
+\[
+ A_*\ge 4u_2+\max(0,d-(p+1)u_2)\ge 4d/(p+1)\ge 3d/p .
+\]
+For the first inequality, in addition to $2(u_1+u_2+u_3)$ retain the contribution $d-(p+1)u_2-\epsilon_2$ from pair $12$ when helpful. A lost unit if $\epsilon_2=1$ is supplied by $2(u_3-u_2)$ when $u_3>u_2$, and otherwise by $\epsilon_2\epsilon_3$ from pair $23$. When $s=1$, subtract one from each $u_i$ and replace $d$ by $d-p$ in the same inequality. This gives $A_*\ge6+3(d-p)/p\ge3(d+2)/p$, where for $d<p$ we simply use $A_*\ge6$.
+
+Thus $A_*\ge3(d+2s)/p$. Summing over all finite places gives total degree at least $6H/p$ for the three nonzero determinants, since $\deg\det M=2H$. But the first entry of each $R_i$ has degree at most $H/p$ in $Z$ and the second at most $(H-1)/p$, by the degrees of $c_0,c_1,g_0$ and linearity of $T_P$. Each determinant has degree at most $(2H-1)/p$. The contradiction excludes the last case. The completion is affine additive, and the field and span argument in Section~\ref{reduction} proves Theorem~\ref{main}.\hfill$\square$

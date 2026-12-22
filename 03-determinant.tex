@@ -1,0 +1,46 @@
+\section{The quadratic determinant}\label{detsect}
+Assume $t\ge3$. Let $\hh i$ denote the coefficient of $u^i$ under $(X,Y)\mapsto(X+Su,Y+u)$, holding the parameter $S$ fixed. Form $H_i^*$ with columns $F,J,G$ and rows given by $\hh0,\hh1,\hh i$, and take its determinant. Here $H_i^*$ denotes the determinant itself. Then
+\[
+ H_i^*(L_P,Y,a)=0 .
+\]
+The coefficient of $S^j$ has $X$-degree at most $\ell-j$, and the coefficient at $S^2$ in $H_2^*$ is $WG_2$.
+
+\begin{lemma}[Linear relations]\label{linear}
+Let $q$ be a power of $p$, possibly $1$. Suppose $A_0(X^q)+S^q A_1(X^q)=0$ on all the nodes, with $A_i\in k(Y)[T]$ of degree at most $t\ell-2$. Then $A_0=A_1=0$.
+\end{lemma}
+\begin{proof}
+On a node $S^q=(-B/f)^q$ is represented by a polynomial in $X^q$ of degree exactly $t\ell$. After substitution a polynomial of degree at most $2t\ell-2$ vanishes at the $n\ge 2t\ell-1$ distinct values of $L_P^q$, so is zero. Comparison of degrees proves the lemma.
+\end{proof}
+For $q=1$ in particular, $G_2=0$ implies $H_2^*=0$. In that case its linear coefficient gives
+\begin{equation}\label{xy}
+ \partial_Y G_1=M(Y)G_1\qquad\text{for some }M\in k(Y).
+\end{equation}
+
+\begin{lemma}\label{primitive}
+Suppose $G_2\ne0$. Write $H_2^*=C A$ with $C$ its content in $k[X,Y]$ and $A$ primitive in $S$. Then $A$ divides $H_i^*$ for $2\le i\le t$, and
+\begin{equation}\label{conic}
+ A=\sum_{i+j\le2}q_{ij}(X^t,Y^t)S^i(X-SY)^j,\qquad
+ t\deg_T q_{ij}(T,Z)+i+j\le\ell
+\end{equation}
+for each nonzero term. In particular $A_2=[S^2]A$ belongs to $k[X^t,Y]$.
+\end{lemma}
+\begin{proof}
+Pseudo-divide $H_i^*$ by $H_2^*$ in $S$. In each step multiply by the leading coefficient $WG_2$ and subtract a shifted multiple of $H_2^*$ to cancel the highest term. The bound $\ell-j$ for the $X$-degree at $S^j$ increases by at most $\ell-2$ per step. Thus the linear remainder, after at most $i-1$ steps, has coefficient degrees at most $\ell+(i-1)(\ell-2)\le t\ell-2$ and vanishes at all nodes. It is zero by the preceding observation. Gauss's lemma proves divisibility by $A$.
+
+The same argument applies to $\hh i H_2^*$ for $1\le i\le t-2$, which vanishes along every node and has $S$-degree at most $i+2$. There are at most $i+1$ division steps. Since $A$ and $C$ are coprime, induction using the Hasse product rule gives $A\mid\hh i A$. Every nonzero derivative would have smaller total degree in $X,Y$, so all these derivatives vanish. The indices include all $p$-power digit places below $t$. Hence $A(SY+U,Y,S)$ uses $Y$ only through $Y^t$.
+
+Group the powers of $U=X-SY$ by residue modulo $t$, replacing $U^t$ by $X^t-S^tY^t$. This writes $A=\sum_{j<t}(X-SY)^j Q_j(X^t,Y^t,S)$. In the basis of $X^iY^j$, $i,j<t$, over $k[X^t,Y^t]$, the coefficient at $X^0Y^j$ is $(-S)^j Q_j$. Thus $\deg_S Q_j\le2-j$. Finally the coefficient at $X^{tk+j}$ in this representation comes only from the $j$-th term, after fixing its residue in $Y$ as well. More explicitly, at $X^{tk+j}S^i$ the summand from $q_{ij}$ has $Y$-residue zero and those from larger second indices have distinct positive residues at most two. Since $\deg_X [S^i]A\le\ell-i$, this proves the degree bound.
+\end{proof}
+
+\topic{When the low digits vanish}\label{low}
+Let $b\ge3$ be a power of $p$ with $b\le t$. Suppose $G$ has only $X$-powers $0,1$ modulo $b$. Then the determinants $H_i^*$ are linear for $2\le i<b$, so they vanish. Divide $F,J,G$ by a nonzero $X$-coefficient $D(Y)$ of $G_1$. The same determinants still vanish by the Hasse product rule. Use tildes for the scaled polynomials. Write the order-$i$ derivatives of $\widetilde F,\widetilde J$ as a common linear combination of their first derivatives and their values, with coefficients $\alpha,\beta$ respectively. This is possible since their Wronskian is nonzero. The constant and linear coefficients of the determinant give
+\[
+ \hy i\widetilde G=\alpha\partial_Y\widetilde G+\beta\widetilde G,
+ \qquad \hy{i-1}\widetilde G_1=\alpha\widetilde G_1.
+\]
+By normalization $[X^m]\widetilde G_1=1$ for some $m\equiv0\bmod b$, so $[X^{m+1}]\widetilde G=1$ as well. Hence $\alpha=\beta=0$. In particular $\widetilde F,\widetilde J$ and each $X$-coefficient of $\widetilde G$ are linear combinations of $1,Y$ over $k(Y^b)$, and $\widetilde G_1$ has coefficients in $k(Y^b)$. Indeed the derivatives of orders $1,\ldots,b-2$ of those last coefficients vanish, which includes every $p$-power digit place below $b$. The assertions for rational functions follow by clearing a denominator which is a $b$-th power. Their finite valuations are $0$ or $1$ modulo $b$. The original $F,J$ are coprime by squarefreeness of $f$, so each zero of $D$ has order $0$ or $-1$ modulo $b$.
+
+At a bad slope where some such $D$ is a unit, $s_d$ is $0$ or $1$ modulo $b$ and thus at least $b$. If all the coefficients vanish there, they vanish to order at least $b-1$, and \eqref{offset} again gives $s_d\ge b$. Each bad slope then costs at least $b$ in Wronskian degree. In this case we have proved
+\begin{equation}\label{stronggood}
+ g\ge te+1-2(e-1)/b .
+\end{equation}

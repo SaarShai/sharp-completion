@@ -1,0 +1,98 @@
+\section{When \texorpdfstring{$c$}{c} is nonzero in the field}\label{invertible}
+Suppose $c\ge3$, $c\ne0$ in $k$ and $N=n=2c-1$. We use the interpolation of Section~\ref{reduction}, including its local product divisibility. We prove that $U$ lies on two lines with $c$ points each meeting in one point of $U$. Section~\ref{reduction} then identifies the subgroup over the original field.
+
+The prime plane with $N\le p$ is covered by Sziklai \cite{Equality}. His Sections 2--4 use integer weights from a second derivative and concurrence of centroid lines, following Csajb\'ok \cite{Csajbok}. The conclusion in characteristic zero can also be obtained by specialization, as explained at the end of this appendix. Here we allow small characteristic, including $p\mid c-1$. We use the first nonzero weighted coefficient of a polynomial and an integer count of off-center secants. No division by a line size or power-sum index is needed.
+
+\subsection{The lines of singletons}
+Use the notation $L_P,B,f$ of Section~\ref{reduction}. In this appendix set
+\[
+ R=\prod_{P\in U}(X-L_P),\qquad G=B_X+f',\qquad \beta=[X^c]B\in k .
+\]
+Differentiating $B(L_P,Y)=-a_P f$ along the node gives $B_Y(L_P,Y)=-a_P G(L_P,Y)$. Thus $BG-fB_Y$ vanishes on every node. Its $X$-degree is at most $2c-1$ and the leading coefficient at that degree is $c\beta^2$. Hence
+\begin{equation}\label{edgeprod}
+ BG-f B_Y=c\beta^2 R.
+\end{equation}
+At every $d\in\D$ we have $B(X,d)G(X,d)=c\beta^2 R(X,d)$. If $\beta=0$, the secant at each $d$ gives $B(X,d)\ne0$, so $G$ vanishes at all $c+1$ slopes, impossible since its top form is $cY^c$. Thus $\beta\ne0$. Every root of $B(X,d)$ is occupied by \eqref{edgeprod} and every occupied projection is a root. At a projection $z$ of multiplicity $m\ge2$, we have $B_X(z,d)=-f'(d)\ne0$. At a singleton simplicity follows from \eqref{edgeprod}. Hence there are precisely $c$ occupied parallels and $G(X,d)$ has order exactly $m-1$ at each $z$. Every point is a singleton at some slope, since $G(L_P,Y)$ has degree $c$ with leading coefficient $c$.
+
+Translate so that $[X^{c-1}]B=0$. Indeed this coefficient is at most linear in $Y$, and a translation replaces $X$ by $X+aY-b$ and adds $af$ to $B$. The change in the coefficient is $c\beta(aY-b)$.
+
+At any $d\in\D$ put $W_d=f^{[2]}(d)/f'(d)$. We claim
+\begin{equation}\label{edgeH}
+ B_Y(X,d)=W_d\big(B(X,d)-X G(X,d)/c\big).
+\end{equation}
+At a projection of multiplicity $m\ge2$ differentiate the local divisibility of $B+(X-z)f/(Y-d)$ once in $Y$. The product on differentiation retains at least $m-1$ of the factors. Consequently
+\[
+ B_Y(X,d)\equiv -(X-z) f^{[2]}(d)
+             \equiv W_d B(X,d)\pmod{(X-z)^{m-1}} .
+\]
+Thus $G(X,d)$ divides $B_Y(X,d)-W_d B(X,d)$. The quotient is at most linear. Comparing the top two coefficients gives \eqref{edgeH}, since $\deg_X B_Y\le c-1$, $[X^{c-1}]B_Y=0$ and $[X^{c-2}]G=0$.
+
+On every node $B_Y(L_P,Y)=-a_P G(L_P,Y)$ where $P=(a_P,b_P)$. Thus at a singleton with projection $z$,
+\begin{equation}\label{edgeline}
+ a_P=W_d z/c .
+\end{equation}
+In particular the singletons at a given slope lie on one line through the chosen origin.
+
+\subsection{The center and its lines}
+For each occupied $z$ at $d$ set $\gamma_z=1+f'(d)/B_X(z,d)$, nonzero exactly at singletons. Lagrange interpolation at the $c$ roots of $B(X,d)$ gives
+\begin{equation}\label{edgemom}
+ \sum_z\gamma_z z^i=\sum_z z^i\qquad(0\le i\le c-2).
+\end{equation}
+Indeed $\sum_z z^i/B_X(z,d)=0$ by the top coefficient. The right side for $i=1$ vanishes by the translation. A nonzero singleton has $z\ne0$: by \eqref{edgeline} when $a_P\ne0$, and from $z=-b_P$ when $a_P=0$. Hence it has a second nonzero singleton on the same line through the origin. Each nonzero point occurs in this way. These lines are nonvertical since abscissae are distinct.
+
+If the origin were absent, each such line of slope $\mu$ with $k$ points would give $(Y-\mu)^k\mid B(0,Y)$ by evaluating the local product at $X=0$. The sum of the $k$ is $N>c$, so $B(0,Y)=0$ identically. This puts zero in $V=U$, a contradiction.
+
+Let the lines through zero with further points have slopes $\mu_1,\ldots,\mu_r$ and let $k_i$ count their nonzero points. Then $2\le k_i\le c-1$, since joining a point outside any line to its points gives at most $c$ different directions besides that of the line. Also $\sum_i k_i=2(c-1)$. For any $d\in\D$ let $k(d)$ count nonzero points on the central parallel and let $s_d$ count nonzero singletons. Comparing $2c-1$ points with $c$ occupied parallels gives
+\begin{equation}\label{edgeex}
+ s_d=k(d)+\sum_{\substack{z\ne0\\m_z\ge3}}(m_z-2).
+\end{equation}
+When $s_d>0$, assign $d$ to the unique line $i(d)$ of its nonzero singletons by \eqref{edgeline}. A nonzero singleton on this line has $a_P\ne0$ and $z=(d-\mu_i)a_P$, so $W_d(d-\mu_i)=c$ and $W_d\ne0$. Let $l_i$ count slopes assigned to $i$. Each $l_i\ge1$ and $\sum_i l_i\le c+1$.
+
+\subsection{The first coefficient and the assignments}
+Write $B/\beta=X^c+\sum_{j=2}^c b_j X^{c-j}$ with $\deg b_j\le j$ for $j\le c-2$. Choose the first $j$ from $2$ to $c-2$ for which $j b_j\ne0$ as a polynomial. If none exists take $j=c-1$. By Newton's identities the right side of \eqref{edgemom} vanishes for $1\le i<j$, and equals $-j b_j(d)$ for $i=j\le c-2$. Indices zero in $k$ do not interfere, as earlier coefficients are multiplied by vanishing power sums. If $0<s_d<j$, the equations for $i=1,\ldots,s_d$ give an invertible Vandermonde system on the nonzero singleton projections with weights $\gamma_z z$. This is impossible. Thus $s_d\ge j$ whenever positive, so every $k_i\ge j$. The case $j=c-1$ gives $r=2$. Suppose henceforth $j\le c-2$ and $r\ge3$.
+
+Put $h=b_j'$ so $\deg h\le j-1$ and $[Y^{j-1}]h=j[Y^j]b_j$. Comparing coefficients at $X^{c-j}$ in \eqref{edgeH} gives $h(d)=(j/c)W_d b_j(d)$. Hence
+\begin{equation}\label{edgeassign}
+ (Y-\mu_i)h(Y)-j b_j(Y)
+\end{equation}
+has degree at most $j-1$ and vanishes at each slope assigned to $i$, since $W_d(d-\mu_i)=c$ there. It can be identically zero for at most one $i$.
+
+Suppose an identity occurs for $I$. Whenever $b_j(d)\ne0$, \eqref{edgemom} forces $s_d>0$ and comparison in \eqref{edgeassign} gives $i(d)=I$. Hence $l_I\ge c+1-j$. Put $\mu=\mu_I$ and let $A(Y)$ be the product of the $Y-d$ assigned to $I$. By \eqref{edgeH},
+\[
+ Q=(Y-\mu)B_Y-cB+XG
+\]
+is divisible by $A$. The quotient has total degree at most $j$. On each of the $k_I+1$ nodes $X=a(Y-\mu)$ through this line, including $a=0$, one has $Q=caf$ by the node identities. As $k_I+1>j$, interpolation in $X$ after division by $A$ gives $Q=cXf/(Y-\mu)$ identically. Substituting a nonzero point on any other line $i$ yields
+\[
+ (\mu-\mu_i)G(L_P,Y)+cf=c(Y-\mu_i)f/(Y-\mu).
+\]
+Thus $G(L_P,Y)=cf/(Y-\mu)$, and every nonzero point outside $I$ is a singleton at $\mu$. This contradicts \eqref{edgeline} since $r\ge3$.
+
+We have proved $l_i\le j-1<k_i$ for all $i$. For two nonzero points $P,Q$ of line $i$ the difference $G(L_P,Y)-G(L_Q,Y)$ has degree at most $c-1$. It vanishes at the $c+1-l_i$ slopes not assigned to $i$. At $\mu_i$, one of these slopes, the order is at least $k_i$. Indeed differentiating the local product in $X$ on each of these nodes leaves the $k_i$ other factors vanishing there, and the added term is independent of the node. The total order is at least $c-l_i+k_i>c-1$. Thus the node polynomials coincide. Whenever $d$ is assigned to $i$, all $k_i$ points are singletons with the same value of $\gamma_z$, since $B_X=G-f'$.
+
+\subsection{Power sums and counting}
+Write $A_i$ for the nonzero abscissae on line $i$ and $S_i(Z)=\prod_{a\in A_i}(Z-a)$. Substitute $X=(Y-\mu_i)Z$ into
+\[
+ B(X,Y)+X f(Y)/(Y-\mu_i).
+\]
+The coefficient of $(Y-\mu_i)^{k_i+1}$ is a nonzero multiple of $Z S_i(Z)$. Indeed the local product supplies this factor. At $Y=\mu_i$ the displayed polynomial is $X^{k_i+1}Q_i(X)$, with derivative $G(X,\mu_i)$ of exact order $k_i$ at zero. Thus $(k_i+1)Q_i(0)\ne0$, and $Q_i(0)$ is the coefficient at $Z^{k_i+1}$. Differentiate in $Z$ and evaluate at each $a\in A_i$. The resulting values are equal, by the equality of the node polynomials just proved. Hence $a S_i'(a)$ is constant, so $Z S_i'-k_i S_i$ is constant by degree. It is nonzero by separability. It follows that $m[Z^{k_i-m}]S_i=0$ for $1\le m<k_i$. Newton's identities give
+\[
+ \sum_{a\in A_i}a^m=0\qquad(1\le m<k_i).
+\]
+In particular, at any $d$ assigned to $i$ with $k_i>j$, equation \eqref{edgemom} at $j$ gives $b_j(d)=0$ because the singleton projections are $(d-\mu_i)A_i$ and their weights agree. Thus $\sum_{k_i>j}l_i\le j$. A maximum $k_i$ occurs on at least two lines, since at its own slope \eqref{edgeex} requires at least that many nonzero singletons on another line.
+
+Put $m=c-1$, $u_i=k_i-j$ and $U_1=\sum u_i$, so $2m=rj+U_1$ and $\max u_i\le U_1/2$. The total of $m_z-2$ over all noncentral parallels of size at least three is, by \eqref{edgeex},
+\[
+ E_*=\sum_i(l_i-1)k_i\le j(m+2-r)+j U_1/2 .
+\]
+Each such parallel has at most $r-1$ points. Its direction is assigned by \eqref{edgeex}, and every nonzero point of the assigned line is a singleton. The sum of $(m_z-1)(m_z-2)$ over all occupied parallels in all determined directions is $2m(m-1)$, by counting ordered pairs and subtracting twice the sum of $m_z-1$. Removing the central lines gives
+\[
+ 2m^2-\sum_i k_i^2\le (r-2) E_* .
+\]
+But the left side minus $(r-2)[j(m+2-r)+j U_1/2]$ equals
+\[
+ (r-2)^2 j+U_1^2/2-\sum_i u_i^2>0 ,
+\]
+using $\max u_i\le U_1/2$. This contradiction proves $r=2$. Both lines contain $c$ points, as required.\hfill$\square$
+
+\topic{Comparison in characteristic zero}
+The bound $N\le2\delta-3$ also follows by duality from Abe and Dimca \cite[Theorem 1.1]{AD}. To recover equality from \cite{Equality}, first project generically and specialize the finitely many coordinates to a number field while preserving all nonzero differences and determinants relevant to incidences and parallelism. Such a specialization exists by taking a maximal ideal of the finitely generated $\mathbb Q$-algebra with these nonzero quantities inverted and using Zariski's lemma. Reducing at a sufficiently large completely split prime, avoiding the finitely many denominators and zeros, preserves the same relations. Sziklai's theorem in the prime plane now gives two lines, and the preserved incidences lift this conclusion. In positive characteristic the same transfer to a prime field is unavailable in general. For instance a subgroup of order four exists in $\F_{121}^\times$ but not in $\F_{11}^\times$.

@@ -1,0 +1,58 @@
+\section{A fixed point in characteristic two}\label{mateven}
+Suppose $p=2$, $t\ge4$, $Q=t$. Choose a good $d$ retaining $C_T\ne0$ with $v_0'\ne0$ by Lemma~\ref{rho}. Translate the slope coordinate to put $d=0$, so the nodes are $z+aY$ with $z=ad-b$ in the original coordinates. After the corresponding constant change of columns in \eqref{coord} and the regular normalization of Lemma~\ref{rho}, write
+\[
+ M(0)=\begin{pmatrix}1&0\\ f_0&h_0\end{pmatrix},\quad h_0\ne0,\qquad
+ u=(U,B_0)^{\mathsf T}.
+\]
+Use the identities of Section~\ref{matrix} in this chart. Differentiate \eqref{mt} in $Z$ and set $Z=0$. From this point on coefficients and partial derivatives are evaluated there. We have
+\begin{equation}\label{mates}
+\begin{aligned}
+ U_T+\Gamma C_T&=C^{t+1},\qquad \Gamma=U^t+T C^t,\\
+ f_0^t U_T+h_0^t (B_0)_T+U_{TZ}+B_0^t C_T+\Gamma C_{TZ}&=C^t C_Z .
+\end{aligned}
+\end{equation}
+
+\topic{A polynomial identity from pairs}
+For a projection $z$ put $T=z^t$ and $\sigma=a^t$. Then $z=\Gamma(T)$. Write $(f_1,h_1)$ for the second row of $M'(0)$. The second row in \eqref{matnode} and its derivative along the node give
+\[
+\begin{aligned}
+ f_0 z^{1/t}+h_0 a^{1/t}&=B_0+C a,\qquad
+ h_0^t a=B_0^t+f_0^t z+C^t\sigma,\\
+ f_1 z^{1/t}+h_1 a^{1/t}
+  &=(B_0)_Z+\sigma (B_0)_T+a(C_Z+\sigma C_T).
+\end{aligned}
+\]
+Eliminate $a^{1/t}$, multiply by $h_0^t$ and replace $a$. The resulting quadratic in $\sigma$ has leading coefficient $C^t C_T$ and linear coefficient
+\[
+ h_0^t(B_0)_T+(B_0^t+f_0^t z)C_T+C^t(C_Z+\lambda_0 C),\qquad
+ \lambda_0=h_1/h_0 .
+\]
+By \eqref{mates} this last coefficient is $L=P+\Gamma V_1$ with
+\[
+ P=U_{TZ}+(f_0^t+\lambda_0)U_T,\qquad
+ V_1=C_{TZ}+(f_0^t+\lambda_0)C_T.
+\]
+Both $P,V_1$ use only $T^2$, of $T$-degree at most $\ell/t-1$.
+
+For any nonzero difference $w$ of abscissae on a parallel, subtraction in the quadratic gives $C^t C_T w^t=L$ even when $C_T=0$. Also $w^{t-1} C^t=h_0^t$ by \eqref{ratio}, so $L=h_0^t C_T w$. At these projections $L^t=P^t+T V_1^t$ because $\Gamma(T)^t=T$. Eliminating $w^t$ now gives
+\begin{equation}\label{binfixed}
+ C^t(P^t+T V_1^t)=h_0^{t^2} C_T^{t-1} L .
+\end{equation}
+Both sides have degree at most $2\ell$ since $\deg_T C\le(\ell-1)/t$ and $\deg_T C_T,\deg_T V_1\le(\ell-1)/t-1$. By \eqref{puretriple} there are at most $\deg C_T$ projections supporting three or more points. Thus \eqref{budget} gives at least $te-1-(t-1)\deg C_T>2\ell$ nonsingletons. This proves \eqref{binfixed} identically, and $L\ne0$ by a nonsingleton where $C_T\ne0$.
+
+\topic{The fixed point}
+Differentiate \eqref{binfixed} in $T$. Since $P_T=(V_1)_T=C_{TT}=0$ and $\Gamma_T=C^t$, we obtain $V_1^t=h_0^{t^2} C_T^{t-1} V_1$. If $V_1=0$, then $P=L\ne0$ and $C^t P^{t-1}=h_0^{t^2} C_T^{t-1}$, impossible by degrees. Thus $V_1=\eta C_T$ for a nonzero constant $\eta$ with $\eta^{t-1}=h_0^{t^2}$. Put $\xi=P/(\eta C_T)$. Division in \eqref{binfixed} gives
+\[
+ C^t(\xi^t+T)=\xi+\Gamma,\qquad\text{hence}\qquad \xi=(U+C\xi)^t .
+\]
+
+\topic{Excluding the fixed point}
+Use \eqref{scalars}--\eqref{heightE} with $K=C$ and $r=1$, so $C=N_0 H^2$, $C_T=B^t H^2$ and $U_T=v_0^t C_T$. We have $H^2\mid B^2v_0'$ by the formula $v_0'=(w_0-v_0^t) C_T+w_0'C$, since $w_0=D/B$ and $v_0=E_0/B$. As $v_0'\ne0$, \eqref{heightE} gives $2\deg H<2M_0/t$. Thus $C$ has at least $M_0-\deg H>(1-1/t)M_0\ge a_0/2$ simple roots, where $a_0=\deg C=M_0+2\deg H$ and $t\ge4$.
+
+Let $v_*=U+C\xi$, so $\xi=v_*^t$. At any finite pole of $v_*$ of order $b$ the equation $v_*=U+C v_*^t$ forces $\ord C=(t-1)b$. Hence the denominator degree is at most $a_0/(t-1)$ and no simple root of $C$ is a pole. At infinity the pole order is at most $a_0/t^2$ since $\deg U\le a_0+a_0/t$ by \eqref{scalar} and \eqref{factorK}. Thus the numerator degree of $v_*'$ is at most $2a_0/(t-1)+a_0/t^2<a_0$.
+
+On the other hand \eqref{mates} and the fixed point equation give
+\[
+ v_*'=U_T+C_T\xi=C^t\big[C+C_T(T+\xi^t)\big].
+\]
+At every simple root of $C$ this has order at least $t$. Hence $v_*'=0$, so $\xi=U_T/C_T=v_0^t$. The last display gives $\xi^t=T+C/C_T=w_0^t$. Consequently $w_0=\xi$ and $v_0=U+w_0 C=v_*$, contrary to $v_0'\ne0$.

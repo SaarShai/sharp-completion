@@ -1,0 +1,47 @@
+\section{Recognizing and computing the completion}\label{recognition}
+There is a converse to the use of a subfield in Theorem~\ref{main}. An elementary counting argument gives a sufficient condition for a subfield span to preserve the directions. The theorem shows that the test must succeed at the threshold.
+
+\begin{corollary}\label{ranks}
+Let $E=\F_{p^h}$ and let $U$ be noncollinear. For each $d\mid h$ write
+\[
+ K_d=\F_{p^d},\quad A_d=\aff_{K_d} U,\quad
+ r_d=\dim_{K_d} A_d,\quad M_d=p^{d(r_d-1)}.
+\]
+Fix $\epsilon\in\{0,1\}$ and assume $N\ge 2c-\epsilon$. Then the divisors $d$ satisfying $2M_d\le N+\epsilon$ form the empty set precisely in the second alternative of Theorem~\ref{main}. Otherwise they have a greatest element $d_*$ under divisibility, with $V=A_{d_*}$ and $K_{d_*}$ the field in the first alternative. Moreover $M_{d_*}$ is the largest power of $p$ at most $c$.
+\end{corollary}
+\begin{proof}
+Translate a point of $U$ to zero. For any $d$ with $M_d<N$, each direction determined by $A_d$ partitions $A_d$ into at most $M_d$ occupied parallels, since each contains at least $p^d$ points. Two points of $U$ then lie on the same parallel. Thus $\D(A_d)=\D(U)$ and $A_d\subseteq V$. This implication uses no numerical hypothesis on $c$.
+
+Now assume $2c\le N+\epsilon$. If $U=V$ is exceptional, $M_d<N$ would imply $U=A_d$, impossible by Section~\ref{problem}. Thus in this case no divisor qualifies. In the other case write $K=K_{d_*}$ for the field of Theorem~\ref{main} and $s=|K|$. Then $V=A_{d_*}$, and projection along a minimum direction gives $M_{d_*}=|V|/s\le c$ by Section~\ref{reduction} (directly for $c=2$). Thus $d_*$ qualifies. Counting the one-dimensional $K$-subspaces of $V$ gives
+\[
+ M_{d_*}\le c\le (|V|-s)/(s-1)<2M_{d_*}.
+\]
+If $2M_d\le N+\epsilon$, then $M_d<N$ and multiplication by any element of $K_d$ sends $U$ into $V$. Since such multiplication commutes with $K$, it preserves $V=\aff_K U$. On a line through zero meeting $V$ in precisely $s$ points the intersection is a one-dimensional $K$-space. Its preservation forces $K_d\subseteq K$, as required.
+\end{proof}
+
+\begin{corollary}\label{decision}
+Given $N$ distinct noncollinear points of $E^m$, $E=\F_{p^h}$, one can decide $N\ge 2(\delta-1)-\epsilon$ for $\epsilon\in\{0,1\}$ and, in the affirmative case, identify the exceptional alternative or return a base point, subfield and basis for the completion. At most $N+\epsilon-1$ candidate directions are needed after the ranks have been computed. The algorithm uses $N\operatorname{poly}(m,\log |E|)$ bit operations and $\operatorname{poly}(m,\log |E|)$ bits of working space given a polynomial representation of $E$. Under a promise that the inequality holds, ranks alone suffice.
+\end{corollary}
+\begin{proof}
+First suppose there is a divisor with $2M_d\le N+\epsilon$. Take the numerically largest such divisor. Then $A_d$ has the actual directions of $U$ even if the inequality fails, by the first paragraph of the preceding proof. For $s=p^d$ we need only inspect
+\[
+ (s^{r_d}-1)/(s-1)\le 2s^{r_d-1}-1\le N+\epsilon-1
+\]
+one-dimensional $K_d$-subspaces of the translate of $A_d$ through zero. Count their distinct $E$-directions, compare with $(N+\epsilon)/2+1$, and apply Corollary~\ref{ranks} if the answer is affirmative.
+
+For clarity, no list of previous directions is necessary. Choose an ordered $K_d$-basis $v_1,\ldots,v_{r_d}$ of the translated space and write $B_j$ for the span of the first $j$ vectors, $B_0=0$. For each $j$ visit $v=v_j+w$ for $w\in B_{j-1}$. Count $Ev$ precisely when $Ev\cap B_{j-1}=0$. At the first index where a given $E$-line meets $B_j$ nontrivially, normalizing the last coefficient gives exactly one such vector, since two would have a nonzero difference in the earlier intersection.
+
+In a polynomial basis for $E$ over $\F_p$, compute the prime-field span of the differences from the base point in one pass. A basis of $K_d$ is obtained as the kernel of $x\mapsto x^{p^d}-x$ by powering the matrix of Frobenius. Its entries are obtained by modular polynomial exponentiation. Insert the products of the stored generators by this basis into a prime-field echelon basis. The final rank is $d r_d$. Retaining each generator whose products increase rank gives the required $K_d$-basis. The intersection tests are also linear algebra over $\F_p$. Enumeration of each $B_{j-1}$ uses a counter on at most $mh$ prime-field coordinates. The divisor search needs at most $h$ trials.
+
+If there is no qualifying divisor, reject unless $\epsilon=1$ and $N$ is odd. It remains to recognize the two-line example with $l=(N-1)/2$ nonzero points on each axis. A triangle suffices when $l=1$, since characteristic two would already give $M_1=2$. Otherwise take a noncollinear triple during the first pass. In a valid example one of its three joining lines must be an axis. Check all three candidates in parallel. In the second pass count the points on each candidate line and retain two outside points when available. There must be $l+1$ points on the line, and the line through the two outside points must intersect it in one point. Use this intersection as origin. In a third pass check that it occurs, that the two lines cover the input, and that on each line all nonzero coordinates have the same $l$-th power, possibly different for the two lines. Dividing by one coordinate on each line then gives all $l$ distinct roots of $x^l=1$ on both. This is impossible for $p\mid l$. Conversely these checks suffice since this configuration determines exactly $l+2$ directions. The first alternative would have given a qualifying divisor. Thus the exceptional output in this case is $V=U$.
+
+These computations give the stated bounds using $\log N\le m\log |E|$. One pass suffices when $\epsilon=0$ or the inequality is promised, and at most three suffice otherwise. Duplicate removal is outside the bounds.
+\end{proof}
+
+\topic{A partial set with singletons}
+Take $E=\F_{81}$ and an element $\theta$ of degree four over $\F_3$. Put $H=\langle 1,\theta\rangle_{\F_3}$ and $A=H\times\F_3$. Its $27$ points determine ten directions, the horizontal one and the nine given by $(a,1)$ for $a\in H$. Any $18$ points of $A$ determine all ten since each direction has at most nine occupied parallels. For instance, choose one point with first coordinate zero and $17$ points with nonzero first coordinate. The vertical through the first point is a singleton. The rank test selects $d=1$ and recovers all of $A$. Indeed $H$ spans $E$ over $\F_9$, and the $\F_3$-span of the translated input already has size $27$. Thus $M_1=9$ and $M_2=M_4=81$.
+
+\topic{Prescribed directions}
+Suppose adjacency on the affine points is defined by a list of $k$ permitted directions. Every noncollinear clique $U$ with $N\ge2k-3$ lies in a unique maximal clique, the $V$ of Theorem~\ref{main}. This clique is an affine subspace over a finite subfield, except possibly when $N=2k-3$, all $k$ directions occur, and $U=V$ is of the exceptional form. In a finite plane this describes large noncollinear maximal cliques in Desarguesian nets. Compare \cite{BGSY} for cliques containing a long line and \cite{Shai} for uniqueness.
+
+To see why unused directions make no difference, suppose first $c\ge3$. Project $\aff_E(U\cup\{P\})$ generically as in Section~\ref{reduction}, with $P=(a,b)$ outside $V$. The nonzero polynomial $B(L_P,Y)+af$ has degree at most $c$ by the leading form of $B$. At each old slope $d$ it vanishes to order at least the number of old points on the parallel through $P$, by the interpolation product argument. Thus at least $N-c$ old points contribute new directions from $P$, all different since a repeated direction would be old. The enlarged set has at least $N+1>k$ directions. For $c=2$, if $k>3$ then $N\ge5$, impossible by Section~\ref{problem}. If $k=3$ there are no unused directions.

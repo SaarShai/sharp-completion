@@ -1,0 +1,70 @@
+\section{The remaining odd primes above three}\label{prime}
+Continue with $G_2\ne0$, $t=p\ge5$. Only $5$ and $7$ are needed. Here $x=T$. Write $r=P/Q$ in lowest terms in $k[T,Y]$ before specialization. Put $q=\max(\deg_T P,\deg_T Q)$ and $a_0=\deg_T w$. The coefficients of $G$ give
+\begin{equation}\label{sizeodd}
+ Q^{j-1}\mid w,\quad
+ a_0\le(\ell-j)/t,\quad q\le(\ell-1)/(t(j-1)),\quad
+ Q V_0\in k[T,Y],\quad \deg_T(QV_0)\le\ell/t+q .
+\end{equation}
+Indeed $wr^{j-1}$ is polynomial of degree at most $(\ell-1)/t$, and $V_0+w(-r)^j$ is the constant residue coefficient. At the chosen slope $d$, $Q$ remains nonzero as a polynomial. We retain these generic bounds even if the specializations of $P,Q$ acquire a common factor. There are at least $te-1-(t-1)q>(t-1)\ell$ pairs in \eqref{pairdisc} avoiding $Q=0$.
+
+\topic{A nonzero linear term in the discriminant}
+Suppose $E_1\ne0$ at $d$. Then $j=k_0+1$, $L=0$, and multiplication of \eqref{pairdisc} by $y^j$ gives
+\begin{equation}\label{odde}
+ j(\Gamma-V_0^t)(D y+E_1)^{k_0}=\kappa y^j .
+\end{equation}
+The denominator of $D$ divides $w^2$, with numerator degree at most $2a_0$. Also $Q^3 E_1$ has degree at most $\deg_T P+2\deg_T Q$ by the quotient rule for $r_{YY}$. Since $Q^2\mid w$, we have $Q^3\mid w^2$ and $w^2 E_1$ is polynomial. In fact $Qw^2 E_1=(w^2/Q^2)(Q^3 E_1)$ has degree at most $2a_0+\deg_T P$ by the generic estimates. Thus the polynomial $w^2 Q(Dy+E_1)$ has degree at most $\ell+2a_0+q$. After clearing by $Q^t(w^2 Q)^{k_0}$, the degrees in \eqref{odde} are therefore at most
+\[
+ j\ell+(t+k_0)q+(t-1)a_0 < te-1-(t-1)q .
+\]
+Indeed, adding $(t-1)q$ and dividing by $\ell$ gives an upper bound $j+(2t+k_0-1)/(tk_0)+(t-1)/t$, equal to $4.9$ for $t=5$ and at most $j+2<t$ for $t\ge7$. In this comparison the bound $(t-1)(\ell-j)/t$ for $(t-1)a_0$ saves the extra unit since $(t-1)j/t>1$. Thus \eqref{odde} holds identically.
+
+Now reduce $r=P_*/Q_*$ after specialization. At every finite zero of $T-r^t$ the functions $r,V_0$ are regular, the latter by polynomiality of $G$. The factor $\Gamma-V_0^t=w^t(T-r^t)^j$ absorbs any poles of $(D y+E_1)^{k_0}$ since $w^2D,w^2E_1$ are polynomials. Hence $\Gamma=r$ there. As in Lemma~\ref{squaredisc}, at least $t\deg Q_*+1$ roots support at most one point, and triples can occur only at the $\deg Q_*$ possible poles. Lemma~\ref{loss} gives $n=2c-1$ and a unique singleton at zero, hence $r=0$ as in Lemma~\ref{squaredisc}. Equation \eqref{odde} becomes
+\[
+ (D\Gamma+E_1)^{k_0}=(\kappa/j)\frac{\Gamma^j}{w^t T^j}.
+\]
+If $V_0\ne0$, take a simple nonzero zero of $\Gamma/w^t$ by Lemma~\ref{simplezero}. The order of the right side is $j+(j-1)\ord(w^t)$, equal to one modulo $k_0=j-1>1$. Thus $V_0=0$ and $G(X,d)=wX^j$.
+
+\topic{A nonzero constant term}
+If $DL=0$ at every good specialization retaining $w$, the preceding argument and Lemma~\ref{squaredisc} give $XG_1=jG$ and $G_1(0,Y)=0$ by interpolation at more than $e$ slopes. This contradicts Lemma~\ref{centre}. Fix a retained good slope with $D L\ne0$. Then $E_1=0$ and $j=2$ even before specialization. First work over $k(T,Y)$. Divide $H_t^*/W$ by the monic quadratic. Before division, all terms except $G_t S^t$ have $S$-degree at most two since $G$ has only residues $0,1,2$ modulo $t$. Their linear coefficient has degree at most one in $l=X-r$, and the quadratic coefficient is independent of $l$. This linear degree bound survives reduction. The linear coefficient of the remainder of $S^t$ is $\Delta^{k_0}$, by subtracting values on the two roots. Thus Lemma~\ref{primitive} implies that
+\[
+ \big((V_0)_T-2w r_T l+w_T l^2\big)(D l^2+L)^{k_0}
+\]
+has degree at most one in $l$ after reduction by $l^t=T-r^t$. Only exponents $t,t+1$ fold down. The coefficient of $l^3$ forces $r_T=0$. Those of $l^2,l^4$ force $(V_0)_T=w_T=0$ since the determinant is $D^2 L^{2k_0-2}k_0(k_0+1)/2\ne0$. Consequently $V_0,w,r,D,L$ all depend on $T$ through $T^t$, also after specialization.
+
+Return to $d$. Define $\Delta_0(T,X)=w^2(D(X-r)^2+L)$. This is the discriminant of $H_2^*/W$ before making it monic. It has $X$-degree at most $2\ell-2$ on substituting $T=X^t$, and its three coefficients in the low powers of $X$ have $T$-degree at most $2\ell/t$. Squaring the first equation of \eqref{pairdisc} and multiplying by $\Delta_0$ gives
+\[
+ H^2\Delta_0(T,X)^t=\kappa^2 w^{2t-2}\Delta_0(T,\Gamma).
+\]
+On the left we use $X^t=T$ to obtain a polynomial in $T$. Its degree is at most $4\ell$. The right side has degree at most $(2t-2)a_0+2\ell/t+2\ell\le4\ell$ by \eqref{sizeodd}. Thus this is an identity by the pair count. Divide by $w^{2t}$ and write $u=V_0^t-r$, $M_0=T-r^t$. We have
+\[
+ 4 w^{2t} M_0^2(D^t M_0^2+L^t)
+   =\kappa^2\big[D(u+w^t M_0^2)^2+L\big].
+\]
+Comparison in $1,M_0^2,M_0^4$, independent over $k(T^t)$, yields
+\[
+ 4D^{t-1}=\kappa^2,\qquad L=-D u^2,\qquad w^t u^{2t-1}=-2 .
+\]
+At the finite places this last relation gives $u=c_1/J_*^t$, $w=c_2 J_*^{2t-1}$ with nonzero constants $c_1,c_2$ and a polynomial $J_*$. Also $J_* V_0$ is polynomial. Indeed, at a pole of $V_0$ of order $h>\ord J_*$, $r=V_0^t-u$ would have a pole of order $th$. Then $wr^2$ would have a pole of order $2th-(2t-1)\ord J_*>h$, impossible since $V_0+wr^2$ is polynomial.
+
+Putting $T=X^t$ again, define
+\[
+ R(X)=\frac{X-r}{u}=1+\frac{J_*^t X-(J_* V_0)^t}{c_1}.
+\]
+This is a polynomial with $\deg R>t\deg_X J_*(X^t)$ since the powers in the numerator are distinct modulo $t$. We have $G_1=2c_1 c_2 J_*^{t-1}R$. Thus at all nonsingletons $w\ne0$ and $r$ is regular, so every nonsingleton is a pair. From
+\[
+ J_* G(X,d)=J_* V_0+c_2 c_1^2 R^2
+\]
+we obtain $\deg_X G(X,d)=2\deg R-\deg_X J_*(X^t)$ since $\deg_X(J_* V_0)\le(\deg R)/t$. At each pair we have $y=u R(z)$ and $y=u+w^t y^{2t}$, so $R(z)=1-2R(z)^{2t}$. The value $-1$ solves this equation but is excluded by the nonzero discriminant $D u^2(R(z)^2-1)$.
+
+We can use both the squared and the original equations at this one slope. Since $4D^{t-1}=\kappa^2$, we have $2D^{k_0}=\sigma\kappa$ for a fixed sign $\sigma$. Substituting $H=2w^t u^tR(z)^t$ and $w^t u^{2t-1}=-2$ into \eqref{pairdisc} shows that $R(z)$ is a common root of
+\[
+ 2Z^t(Z^2-1)^{k_0}+\sigma
+ \quad\text{and}\quad
+ \frac{2Z^{2t}+Z-1}{Z+1}.
+\]
+Both have degree $2t-1$ and leading coefficient two, but the coefficients of $Z$ are zero and two. Their difference has at most $2t-2$ roots. Putting $b=\deg_X J_*(X^t)$ and using \eqref{budget} gives
+\[
+ te-1\le\#\{\text{pairs}\}\le(2t-2)\deg R
+ =t\deg_X G(X,d)+tb-2\deg R\le te-2,
+\]
+a contradiction.

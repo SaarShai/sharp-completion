@@ -1,0 +1,147 @@
+\section{The slope quadratic in characteristic two}\label{binary}
+Let $p=2$ and $t\ge4$. We still assume $G_2\ne0$. Here the sum of the two roots replaces the discriminant. Put
+\[
+ T=X^t,\quad Z=Y^t,\quad v=G_1,\quad w=G_2,\quad
+ M=(F J^{[2]}+J F^{[2]})/W .
+\]
+For the primitive quadratic $A=aS^2+bS+c_0$ we have
+\[
+ a\in k[T,Y],\qquad b\in k[T,Y]+Xk[T,Y],\qquad
+ \gamma=b/a=(v_Y+Mv)/w.
+\]
+In fact $b\ne0$. If it vanished, \eqref{conic} would force $q_{11}=q_{10}=q_{01}=0$ by residues. Then $A$ would be a square, with square root a linear relation at all but at most $\ell-2$ nodes dividing the content. Substituting $S=-B/f$ gives a nonzero polynomial of degree at most $t\ell+\ell$ in $X$, since $\deg_X \sqrt{c_0}\le\ell/2<t\ell$ and $a\ne0$. This is less than $n-(\ell-2)$, impossible.
+
+\subsection{A nonzero third derivative}
+Suppose $u=G_3\ne0$. In the basis $1,X,X^2,X^3$ over $k(X^4,Y)$ we have $w=u(X+r)$ with $r\in k(X^4,Y)$. Write $\gamma=\gamma_0+\gamma_1 X$ over $k(T,Y)$. The product $\gamma w=v_Y+Mv$ is even in $X$, so $\gamma_0=\gamma_1 r$. Thus $\gamma_1\ne0$ and $r\in k(T,Y)$. With $y=X+r$ write
+\[
+ G=V_0+B_0 y+u y^3,\qquad v=B_0+u y^2,\qquad V_0,B_0\in k(X^4,Y).
+\]
+Comparing in $v_Y+Mv=\gamma_1 u y^2$ gives $(B_0)_Y=M B_0$ and $u_Y+M u=\gamma_1u$. Lemma~\ref{identity} gives $(vu)_Y=0$ since $t-2$ is even. Hence $(B_0 u)_Y=\gamma_1 B_0u=0$ and $B_0=0$.
+
+Take a good $d$ keeping $u\ne0$ by \eqref{good} and rescale by a constant for $F(d)=1$. Both $r$ and $\gamma_1$ are regular for this specialization by their formulas in $u$ and $W$. After specialization write $r=P/Q$ and $\gamma_1=D/E_0$ in lowest terms over $k[T]$. By the coefficients $u$ and $ur^2$ of $v$ we have $q=\max(\deg P,\deg Q)\le(\ell-1)/(2t)$. Also $E_0(X^t)$ divides $u$ and $\deg D,\deg E_0\le(\ell-3)/t$ by $\gamma_1=(u_Y+Mu)/u$.
+
+Write $\Gamma=G(X,d)^t$, $H=v(X,d)^t$ as polynomials in $T$ and $R=T+r^t$. At any nonsingleton with $Q\ne0$, $v\ne0$ forces $u\ne0$ and $z+r\ne0$. Hence $w\ne0$ and this is a pair by Lemma~\ref{local}. The leading coefficient $W(d)w(z,d)$ is nonzero, and $E_0(z^t)\ne0$ by the divisibility above. Its offset is $h=\gamma_1(z+r)$ and \eqref{ratio} gives
+\[
+ H\gamma_1^{t-1}R=H'_d(d)^t(\Gamma+r).
+\]
+There are at least $te-1-(t-1)q$ such values of $T$. Clearing by $E_0^{t-1}Q^t$ gives degrees at most $\ell+(t-1)(\ell-3)/t+tq<5\ell/2$, below this count. At every finite zero of $R$, $H\gamma_1^{t-1}$ is regular by $H=u^t R^2$ and the divisibility above. The identity thus gives $\Gamma=r$. Each of at least $t\deg Q+1$ such zeros gives a root $z=r(T)$ of $G(X,d)^t-X$ with $v(z,d)=0$. Since triples require $Q=0$, Lemma~\ref{loss} forces $n=2c-1$, a singleton at zero, and $Q$ constant. Thus $R$ has only the simple zero $0$ and $r=0$. We obtain
+\[
+ \gamma_1^{t-1}=H'_d(d)^t\frac{\Gamma}{u^t T^3},
+ \qquad \Gamma/u^t=T^3+(V_0/u)^t .
+\]
+Here $(V_0/u)^t$ is a fourth power in $k(T)$. If $V_0\ne0$, Lemma~\ref{simplezero} with $j=3$, $q=4$ gives a nonzero simple zero, impossible since $t-1>1$. Hence $G(X,d)=uX^3$. This holds on at least $g-(e-3)>e$ good slopes. We conclude $XG_1=G$ and $G_1(0,Y)=0$, contrary to Lemma~\ref{centre}.
+
+\subsection{Reducing the Frobenius power of the abscissa}
+Now $G_3=0$, so $v,w\in k[X^4,Y]$. The coefficient $b$ is in $k[T,Y]$ since $\gamma$ uses only $X^4$, and $q_{11}=0$. Put
+\[
+ u=\deg_X v,\quad r=\deg_X b,\quad
+ \mu=\deg_X\operatorname{content}_S(H_2^*),\quad D=\ell-\mu .
+\]
+We first prove
+\begin{equation}\label{binarydegree}
+ t\ell+t u+(t-1)r \le 2te-2-\mu .
+\end{equation}
+Suppose some good $d$ preserves the $X$-degrees $u$ of $v$ and $r+\mu$ of $[S]H_2^*$. Then $w(X,d)\ne0$, since otherwise the nonzero linear coefficient would vanish at more than $\ell$ nonsingletons by \eqref{budget}. At least $te-1-(t-1)(\ell-2)/4$ nonsingletons with $w\ne0$ remain by the fourth powers in $w$. These are pairs with offset $\gamma$, so
+\[
+ v(X,d)^t b(X,d)^{t-1}=H'_d(d)^t a(X,d)^{t-1}
+\]
+holds identically, by degrees below $2\ell$ in $T$. Thus $tu+(t-1)r\le(t-1)(D-2)$, giving \eqref{binarydegree}. If no such slope exists, the two leading coefficients exclude at most $e-1-u$ and $3e-3-r-\mu$ slopes by total degree. Thus $(t-1)e+2\le4e-4-u-r-\mu$ and $u+r+\mu\le e-6$, again sufficient.
+
+Modulo $S^2+\gamma S+c_0/a$ repeated squaring gives
+\[
+ S^t\equiv\gamma^{t-1}S+K_t,\qquad
+ K_t=\sum_{j=1,2,4,\ldots,t/2}\gamma^{t-2j}(c_0/a)^j .
+\]
+On the nodes, \eqref{node} and its first derivative give
+\[
+ S=(X F^t+G^t)/f,\qquad
+ v^t S^t+G_Y^t= F'^t X+(YF'^t+J'^t)S .
+\]
+Substitute the remainder for $S^t$ in the second equation, then the first formula for $S$. This gives an identity in $X,Y$. Indeed, after clearing by $fa^{t-1}$ the polynomial vanishes at all but at most $\mu$ nodes dividing the content. Polynomial division with leading-coefficient multipliers makes the assertion valid even when $a$ vanishes on a node. The $v^t b^{t-1} S$ term after clearing has the bound \eqref{binarydegree}. All others have degree at most $t\ell+(t-1)D\le 2te-2-\mu$, since $D\ge2$, $\deg_X v^t=tu<t\ell$ and $a^{t-1}K_t$ has degree at most $(t-1)D$.
+
+Write $c_0/a=d_0+d_1 X+d_2 X^2$ over $k(T,Y)$. The $X^2$ component of the identity gives $\gamma^2 d_2=d_1^2$, as only $j=1,2$ in $K_t$ can contribute. Since
+\[
+ b=q_{10}+Y q_{01},\quad a=q_{20}+Y^2 q_{02},\quad
+ d_1=q_{01}/a,\quad d_2=q_{02}/a,
+\]
+we obtain $q_{02}q_{10}^2=q_{20}q_{01}^2$.
+
+We may take $q_{01}\ne0$. Otherwise $q_{10}\ne0$, $q_{02}=0$ and the sum of the roots is in $k(T,Z)^\times$. Choose a missing slope $d$ and substitute
+\[
+ Y=d+1/Y',\quad X=X'/Y',\quad S=X'+Y'S'.
+\]
+The node $X=w_0+a_0 Y$ becomes $X'=a_0+(w_0+d a_0)Y'$. Multiply $F,J,G$ by $Y'^e$ and change the first two columns by the constant inverse transformation of the node coordinates raised to $1/t$. The new $F$ has degree $e$ since $d$ is missing. Scale by $\lambda=f(d)^{-1/t}$ for monicity. The new $k$-th Hasse derivative in $X'$ is $\lambda Y'^{e-k} G_k(X'/Y',d+1/Y')$, preserving $t$, $G_3=0$ and $G_2\ne0$. Along a straight line the displacement is reparametrized with nonzero first derivative. The determinant of rows $0,1,2$ therefore changes by a nonzero factor independent of $S'$ by the triangular chain rule. The sum of the new roots is the old sum divided by $Y'$. Comparing it with $(q'_{10}+Y'q'_{01})/(q'_{20}+Y'^2 q'_{02})$ in the basis $1,Y',Y'^2$ over $k(X'^t,Y'^t)$ gives $q'_{01},q'_{02}\ne0$. We may run the preceding calculation in this chart.
+
+Now $q_{02}\ne0$ since $a\ne0$. With $s=q_{10}/q_{01}$ we have
+\[
+ A=q_{02}(X+(Y+s)S)^2+q_{01}(X+(Y+s)S)+q_{00}.
+\]
+Its roots $r_1,r_2$ in the variable $X+(Y+s)S$ are distinct in a separable extension of $k(T,Z)$. Write $\Lambda=r_1+r_2=q_{01}/q_{02}$, so $\gamma=\Lambda/(Y+s)$. The $X$ component of the substituted identity, using $[X]K_t=\gamma^{t-1}/(Y+s)$ in the residue basis, gives
+\begin{equation}\label{binaryv}
+ v^t\gamma^{t-1}\left(F^t+\frac{f}{Y+s}\right)=W^t,\qquad
+ v^t=\frac{W^t(Z+s^t)}{(s F^t+J^t)\Lambda^{t-1}} .
+\end{equation}
+In particular $s F^t+J^t\ne0$.
+
+\subsection{Contact in the two directions}
+Let $K$ be the separable splitting field of the last quadratic over $k(T,Z)$. The monomials $X^i Y^j$ for $0\le i,j<t$ remain a basis over $K$, by linear disjointness of separable and purely inseparable extensions. Set
+\[
+ \alpha_i=\frac{X+r_i}{Y+s},\qquad
+ \tau_i=\alpha_i^t=\frac{T+r_i^t}{Z+s^t},\qquad
+ D_i=\partial_Z+\tau_i\partial_T .
+\]
+The derivations extend uniquely to $K$. We claim $G=U_i F+V_i J$ with $U_i,V_i\in K(\alpha_i)$. First choose coefficients in $K(X,Y)$ making this true at orders zero and one along $(X+\alpha_i h,Y+h)$, holding the coefficients fixed. This is possible by $W\ne0$. By Lemma~\ref{primitive} the equality persists through order $t$. Through order $t-1$, elements of $K(\alpha_i)$ stay fixed, since $T,Z$ change first at order $t$, separable roots lift uniquely, and $\alpha_i$ itself is unchanged to these orders. Express $G,F,J$ as polynomials in $Y$ of degree less than $t$ over $K(\alpha_i)$, which is possible since $X=r_i+\alpha_i(Y+s)$ and the basis is unchanged. Their difference with the chosen coefficients held fixed vanishes to order $t$, hence is the zero polynomial. The two columns for $F,J$ are independent since a dependence would place $J/F$ in $K(\alpha_i)\cap K(Y)=K$, contrary to $W\ne0$. Two independent coefficient equations now place the chosen coefficients in $K(\alpha_i)$.
+
+Suppress $i$ and represent $U,V_1$ as polynomials in $\alpha$ of degree below $t$. Under the same displacement, elements of $K$ gain $D$ at order $t$, and $\alpha$ gains $(D r+\alpha D s)/(Y+s)$. Thus the equality at order $t$ gives
+\begin{equation}\label{directioncontact}
+ (D U)F+(D V_1)J+
+ \frac{D r+\alpha D s}{Y+s}(U_\alpha F+(V_1)_\alpha J)=0 ,
+\end{equation}
+where $D$ acts on coefficients. The $\alpha$ derivatives cannot both vanish since $G_X\ne0$. If $J/F$ is not fractional linear in $Y$ over $K$, the four quantities $F,J,F/(Y+s),J/(Y+s)$ are independent over $K(\alpha)$. Indeed any dependence gives the same rank loss over $K$ by the unchanged $Y$ basis, and multiplication by $Y+s$ would express $J/F$ as a fractional linear function. Hence $D r+\alpha D s=0$.
+
+If $J/F$ is fractional linear, write the $K$-span of $F,J$ as $H$ times the span of $1,Y$, with $H\in K(Y)^\times$. Put $x=\alpha_1$, $h=\Lambda/(Y+s)$. Then $G/(H(Y+s))$ belongs to both $K(x)+hK(x)$ and $K(x+h)+hK(x+h)$. Write it as $U_0(x)+hV_0(x)$ with polynomials of degree below $t$. Expanding in $x+h$ and $h$, with $h^t\in K$, yields
+\[
+ U_0^{[j]}+V_0^{[j-1]}=0\qquad(2\le j<t)
+\]
+for derivatives in their argument, since $1,h,\ldots,h^{t-1}$ are a basis over $K(x+h)$. Differentiate and use the next equation. The system for $U_0^{[j+1]},V_0^{[j]}$ has determinant $(j+1)-j=1$, giving zero for both when $2\le j<t-1$ and also $V_0^{[t-1]}=0$ since $t-1$ is odd. Substitution gives
+\[
+ G/H=A_0(Y+s)+A_1+A_3 X+A_2 (X+r_1)(X+r_2)/(Y+s),\quad A_j\in K .
+\]
+Here $A_2\ne0$ by $G_2\ne0$ since $\hx2$ kills $K(Y)$. On putting $X=r_i+\alpha_i(Y+s)$ the $\alpha_i$ derivative of this expression is $A_3(Y+s)+A_2\Lambda$. Multiply \eqref{directioncontact} by $(Y+s)/H$ and evaluate the resulting polynomial in $Y$ at $Y=s$. Its degree is at most two, less than $t$, so this is legitimate. Again $D r+\alpha D s=0$.
+
+Thus $D_i r_i=D_i s=0$ since $1,\alpha_i$ are independent. As $\tau_1\ne\tau_2$ we get $s_T=s_Z=0$. Differentiation of \eqref{binaryv} in $T$ gives $\Lambda_T=0$, since $v^t$ uses only $T^4$.
+
+\subsection{Polynomiality and degrees at infinity}
+Write $s=(P/Q)^t$ with coprime $P,Q\in k[X^2,Y^2]$, possible since both derivatives of $s$ vanish. From $q_{20}/q_{02}=s^2$ we have $2t\deg_Y Q\le 3e-6$. Indeed $a=q_{20}+Y^2q_{02}$ divides $Ww$ of $Y$-degree at most $3e-4$, and the two terms in $a$ have disjoint residues in $Y$. Take $\Lambda=L^t$ with $L\in k(X,Y)$. Equation \eqref{binaryv} gives
+\begin{equation}\label{binarypol}
+ v=\frac{W(P^t+YQ^t)}{(FP+JQ)(QL)^{t-1}} .
+\end{equation}
+
+Suppose $P/Q$ depends on $X$. Every irreducible factor of $D_*=FP+JQ$ of positive $X$-degree has multiplicity one since $\partial_Y D_*=F'P+J'Q$ is coprime to $D_*$ over $k(Y)$ by $W\ne0$. It is coprime to $P^t+YQ^t$ by $f\ne0$. Thus the order of $v$ there is $-1$ modulo $t-1$, hence at least $t-2$. Let $d_0$ be the $Y$-content of $D_*$ as a polynomial in $X$. Take two $X$-coefficient pairs of $P,Q$ with nonzero determinant $\Delta_*$. Then $d_0\mid\Delta_*$ by coprimality of $F,J$, and
+$F\Delta_*=(D_*)_i Q_j+(D_*)_j Q_i$. Consequently
+\[
+ \deg_Y(D_*/d_0)\ge e-\deg_Y Q,\qquad
+ \deg_Y v\ge(t-2)(e-\deg_Y Q)>e-1,
+\]
+impossible even at $t=4$. Here the first inequality makes the primitive polynomial $D_*/d_0$ nonconstant, so all its irreducible factors have positive $X$-degree and the valuation estimate gives the second inequality. Thus $s\in k(Z)$.
+
+By \eqref{binaryv}, $\Lambda=1/D_0(T,Z)$ for a polynomial $D_0$ in $T$ over $k(Z)$, since $v^t$ is polynomial in $T$. We claim $\Lambda_Z=0$. Put $E_0=Z+s^t$, $\Pi=r_1 r_2$, and $\rho=(r_1)_T=(r_2)_T$ by $\Lambda_T=0$. Repeated squaring of $r_i^2=\Lambda r_i+\Pi$ gives
+\[
+ r_i^t=\Lambda^{t-1}r_i+K_\Pi,\qquad
+ K_\Pi=\sum_{j=1,2,4,\ldots,t/2}\Lambda^{t-2j}\Pi^j .
+\]
+Differentiate the quadratic in $Z$. Since $E_0(r_i)_Z=(T+r_i^t)\rho$ by $D_i r_i=0$, comparison at the two distinct roots gives
+\[
+ E_0\Lambda_Z=\Lambda^t\rho,\qquad
+ E_0\Pi_Z=\Lambda(T+K_\Pi)\rho,\qquad \Pi_T=\Lambda\rho .
+\]
+The last identity follows directly from the product rule. If $\rho\ne0$ then $\rho=E_0(D_0)_Z D_0^{t-2}$ is polynomial of $T$-degree at least $(t-2)d$, where $d=\deg_T D_0$. Hence $\Pi_T$ has degree at infinity at least $(t-3)d\ge0$. Write $m$ for the numerator degree of $\Pi$ minus its denominator degree in $T$, so $m\ge1$. In $K_\Pi$ the last term has unique maximal degree $mt/2>1$. Thus $E_0\Pi_Z=\Lambda\rho(T+K_\Pi)$ has degree at infinity at least $mt/2>m$, whereas $\Pi_Z$ has degree at most $m$. This proves the claim.
+
+\topic{Finishing with pairs}
+Now $(D_0)_T=(D_0)_Z=0$. Make $D_0$ monic in $T$ by a scalar in $k(Z^2)$, clear denominators in $k[Z^2]$, remove the content and take $t$-th roots. This yields a primitive polynomial $R\in k[X^2,Y^2]$ for which
+\[
+ v=\nu(Y)R^{t-1},\qquad w=\delta_0(Y)R^{2t-1}.
+\]
+Indeed the first equality follows from \eqref{binaryv}. The second follows from $v_Y+Mv=\gamma w$ since $R_Y=0$ and $\gamma$ is a scalar in $k(Y)$ times $R^{-t}$. The two scalar factors are nonzero polynomials by primitivity.
+
+At every good $d$ with $\delta_0(d)\ne0$ we have $\nu(d)\ne0$ by \eqref{ratio}. Every nonsingleton then has $w\ne0$ and so is a pair. We have $c$ pairs or $c-1$ pairs with the singleton at zero. There are $g_*\ge(t-2)e+4$ such slopes. By Lemma~\ref{pairing} the pair offset on each is represented, up to a nonzero constant, by a polynomial $K_d$ of degree at most $2e-4$. The offset is also a nonzero constant times $R(X,d)^{-t}$ at these roots, using $v_Y+Mv=\gamma w$ and the two factorizations. Thus $K_d R(X,d)^t$ takes the same nonzero value on at least $te-1$ roots. Its degree is at most $2e-4+t(e-2)/(2t-1)<te-1$, so the product and hence $K_d$ are nonzero constants. This is impossible if $n=2c-1$ since $K_d(0)=0$. If $n=2c$ we obtain more than $e$ periods, again impossible. This completes the proof that $G_2=0$.

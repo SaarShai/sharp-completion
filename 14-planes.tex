@@ -1,0 +1,42 @@
+\section{Partial graphs and Cartesian products}\label{planes}
+In a finite plane, a missing direction bounds the size of the completion by the field order. The next step uses the gap between powers of the characteristic.
+
+\begin{corollary}\label{fullgraph}
+Let $U\subset\F_q^2$ be noncollinear, where $q=p^h$ and $N<q$. Each of the following conditions gives a unique extension to $q$ points with the same directions.
+\[
+ \begin{array}{lll}
+ \text{\rm(i)} & N>q/p, & \delta\le (N+2)/2,\\[2pt]
+ \text{\rm(ii)}& N>(2q+1)/3, & \delta\le (N+3)/2.
+ \end{array}
+\]
+In coordinates with a missing direction vertical this extension is the graph of an affine map over a subfield of $\F_q$. Neither strict size inequality can be replaced in general by a weak one.
+\end{corollary}
+\begin{proof}
+In (i) Theorem~\ref{main} makes $|V|$ a power of $p$. There is a missing direction, so $q/p<|V|\le q$. Hence $|V|=q$. Projection to the first coordinate is a bijective affine map over $K$ on $V$, giving the assertion. The same proof works in (ii) after excluding the exception. In that case $l=(N-1)/2$ divides $q-1$ and $2l<q-1$. This forces $3l\le q-1$, contrary to the size hypothesis.
+
+For sharpness in (i), take $h\ge3$, let $\theta$ have degree $h$ over $\F_p$, and set
+\[
+ A=\langle 1,\theta,\ldots,\theta^{h-3}\rangle_{\F_p},\qquad U=A\times\F_p.
+\]
+Here $N=q/p$ and $\delta=p^{h-2}+1$, from the horizontal and the directions of $(a,1)$ for $a\in A$. For $(x,y)\in V$, choose $b\in\F_p$ with $b\ne y$. Comparing with all points of $A\times\{b\}$ gives $(x-A)/(y-b)=A$. Hence $x\in A$ and $(y-b)A=A$. Every scalar preserving $A$ belongs to $\F_p$. Indeed it belongs to $A$, and a highest term of degree $j\ge1$ in $\theta$ gives a contradiction on multiplication by $\theta^{h-2-j}\in A$. Thus $V=U$.
+
+For (ii), take $q>4$ with $q\equiv1\bmod 3$ and $|H|=(q-1)/3$. Then $\mathcal M(H)$ has $N=(2q+1)/3$ points and $\delta=(N+3)/2$. The integer $|H|+1=(q+2)/3$ is not a power of $p$. For odd $p$ it is prime to $p$, and for $p=2$ it is greater than two and divisible by two only once. Section~\ref{problem} gives maximality.
+\end{proof}
+
+The extension result of Sz\H onyi in \cite[Theorem 2.12]{DeBeule} applies when $N>q-\sqrt q/2$ and $\delta\le(q+1)/2$. See also \cite[Theorem 18]{FST} for a varying bound. Corollary~\ref{fullgraph} ties the direction bound to $N$ and allows a positive fraction of the points to be absent.
+
+\begin{corollary}\label{grids}
+Let $A,B\subset E$ have finite sizes $m,n\ge2$. Write
+\[
+ D(A,B)=\left\{\frac{b-b'}{a-a'}:a,a'\in A,\ a\ne a',\ b,b'\in B\right\}.
+\]
+If $|D(A,B)|<\fl{(mn+3)/2}$, then for some finite subfield $K\subseteq E$ the completion of $A\times B$ is $\aff_K A\times\aff_K B$. In particular, if $E=\F_{p^2}$ and at least one factor lies in no affine $\F_p$-line, then
+\[
+ |D(A,B)|\ \ge\ \min\left\{p^2,\fl{(mn+3)/2}\right\}.
+\]
+\end{corollary}
+\begin{proof}
+The vertical direction gives $c=|D(A,B)|$. The strict inequality implies $mn\ge2c-1$. The exception in Theorem~\ref{main} would require $mn$ odd and hence $m,n\ge3$. A union of two lines cannot cover such a grid, since every horizontal row would have to be a component. The affine span of a product over $K$ is the product of the affine spans, as is seen by varying one coordinate at a time. In the quadratic field the product of the two spans has at least $p^3$ points. Hence every direction occurs.
+\end{proof}
+
+For $A=B$ in the quadratic field, Mohammadi \cite[Theorem 1.1]{Moh} gives at least $(m^2+1)/2$ finite slopes when $k p^{2/3}<m<p$ for an absolute constant $k>1$, under the same exclusion of affine $\F_p$-lines. Corollary~\ref{grids} has no size restriction. A direct argument using the inverse Frobenius on a single factor gives stronger estimates for small grids.

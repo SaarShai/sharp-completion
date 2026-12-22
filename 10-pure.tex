@@ -1,0 +1,88 @@
+\section{A single lower power}\label{pure}
+We now have
+\[
+ G=U_0(T,Y)+X C(T,Y),\qquad T=X^Q,\qquad C_T\ne0.
+\]
+There are more than $e$ good slopes retaining $C_T\ne0$, since $g>2e$ and the original coefficients have $Y$-degree at most $e$. Fix any such $d$, divide $F,J,G$ by a coefficient of $C$ nonzero at $d$ and rescale by a constant for $F(d)=1$. In this normalization $C$ has coefficients in $k(Y^p)$ by \eqref{xy}. Specialize at $d$, writing $U_0=U_0(T)$, $C=C(T)$, with primes denoting $T$-derivatives. Put $g_d(X)=G(X,d)$ and $\Phi(x)=(U_0+C x)^t$ with $T$ held fixed. At every nonsingleton, $z=\Phi(z)$ and $C\ne0$ for $T=z^Q$.
+
+Compare orders one and $Q$ of \eqref{offset}. Since $p\nmid Q-1$ we have $C^{[Q-1]}=0$ for the $Y$-derivative, and the $X$-shift first affects $T$ at order $Q$. This gives
+\begin{equation}\label{pureoffset}
+ h^{t-1} C^t=H'_d(d)^t,\qquad h^{Q-1}(U_0'+z C')=\alpha C,\qquad
+ \alpha=H_d^{[Q]}(d)/H'_d(d).
+\end{equation}
+Here $\alpha\ne0$, since otherwise the nonzero polynomial $G_Q(X,d)$ would vanish at more than $\ell$ nonsingletons. Define $s-1=\gcd(Q-1,t-1)$. Then the ratios of nonzero offsets are in $\F_s$ and $m_z\le s$. At every parallel of size at least three,
+\begin{equation}\label{puretriple}
+ C'(z^Q)=0 .
+\end{equation}
+Indeed take offsets $h$ and $\mu h$ with $\mu\in\F_s\setminus\{0,1\}$. Subtract $\mu$ times the first offset expansion from the second. The terms with indices $1,Q$ cancel since $\mu^Q=\mu$, so at order $Q+1$ we get $(\mu^2-\mu)h^{Q+1} C'(z^Q)=0$.
+
+\subsection{\texorpdfstring{When $Q$ is not a power of $t$}{When Q is not a power of t}}
+Write $Q=jR$ with $R=t^m$, $m\ge0$, $1<j<t$. Put $b=t/j$ and $L=(tR-1)/(t-1)$. Both $j,b$ are divisible by $p$ and both $j-1,b-1$ are divisible by $s-1$. Eliminate $h$ from \eqref{pureoffset} to obtain, with $\kappa\ne0$,
+\[
+ (U_0'+z C')^{(t-1)/(s-1)}=\kappa C^{(tQ-1)/(s-1)}.
+\]
+Iterate $\Phi$ in its argument with $T$ fixed. Write
+\[
+ \Phi^m(x)=A+C^{L-1}x^R,\qquad
+ \Gamma=U_0^{tR}+C^{tR}T^b,\quad V_0=U_0'+A C',\quad D=C^{L-1} C'.
+\]
+This includes $m=0$, when $A=0$. At the projections, $z=A+C^{L-1}z^R$ and $z^R=\Gamma$. Split $t-1=(j-1)+j(b-1)$. Then
+\begin{equation}\label{purefold}
+ (V_0+D\Gamma)^{(j-1)/(s-1)}
+ (V_0^j+T D^j)^{(b-1)/(s-1)}
+     =\kappa C^{(tQ-1)/(s-1)} .
+\end{equation}
+This holds identically. Indeed $\deg U_0\le\ell/Q$, $\deg C\le(\ell-1)/Q$ and $\deg A\le(L-1)\ell/Q$ by iteration. Thus the second base on the left has degree at most $jL\ell/Q$ and the first at most $(tL+1)\ell/Q$ since $tL+1=L+tR$. As
+\[
+ (j-1)(tL+1)+(b-1)jL=tQ-1,
+\]
+both sides have degree at most $(tQ-1)\ell/(Q(s-1))<(te-1)/(s-1)$ since $\ell\ge Q+1$. This is below the nonsingleton count by \eqref{budget} and $m_z\le s$.
+
+We have $C^{L-1}\mid V_0$. Otherwise at a root of $C$ of order $c_1$ with $\ord V_0=v<(L-1)c_1$, the bases on the left have orders $v,jv$. This gives $(t-1)v=(tQ-1)c_1$, impossible. Write $C'=W_1 B_1$ and $V_0/C^{L-1}=-W_1 A_1$ with $A_1,B_1$ coprime. Then \eqref{purefold}, raised to $s-1$, simplifies to
+\[
+ W_1^{t-1}(B_1\Gamma-A_1)^{j-1}(T B_1^j-A_1^j)^{b-1}
+    =\kappa^{s-1} C^{tR(j-1)+t-1}.
+\]
+
+At every root of $T B_1^j-A_1^j$ we have $C=0$. We claim $B_1\Gamma-A_1=0$ there too. Otherwise, writing $c_1=\ord C\ge1$ and $w=\ord W_1=\ord C'$ since $B_1\ne0$ there, we obtain
+\[
+ (t-1)w+b-1=(tR(j-1)+t-1)c_1
+\]
+by squarefreeness. If $p\nmid c_1$ then $w=c_1-1$ is too small. If $p\mid c_1$ the equation says $w=-1\bmod p$, impossible for the order of a nonzero ordinary derivative.
+
+At each of these $T$ we therefore have $T=\Gamma^j=U_0^{tQ}$. Hence $z=U_0^t$ is a root of $g_d(X)^t-X$ with $z^Q=T$ and $C(T)=0$, supporting at most one point. At a parallel of size at least three \eqref{puretriple} gives $C'=0$ but $V_0+D\Gamma\ne0$ by \eqref{purefold}, so $B_1=0$. Since $T B_1^j-A_1^j$ has at least $j\deg B_1+1$ distinct roots and $s\le j$, Lemma~\ref{loss} gives $n=2c-1$, $B_1$ constant and a unique singleton at zero. Thus $T B_1^j-A_1^j$ has only the simple root zero. Hence $A_1=0$ and $C(0)=0$.
+
+Substitute $A_1=0$ and $W_1 B_1=C'$ in the simplified identity to get
+\[
+ \left(\frac{TC'}{C}\right)^{t-1}
+ \left(1+\frac{(U_0/C)^{tR}}{T^b}\right)^{j-1}=\text{constant}\ne0 .
+\]
+The second factor has zero derivative since $p\mid b$. Thus $TC'/C$ has zero derivative. It is regular at infinity and has at most simple poles, so it is constant. The second factor must now be constant, which forces $U_0=0$ by orders at zero since $0<b<tR$. Returning to the original polynomials, $G=XG_1$ and $G_1(0,Y)=0$ on more than $e$ good slopes and hence identically. This contradicts Lemma~\ref{centre}.
+
+\subsection{\texorpdfstring{When $Q=t^m$ with $m\ge2$}{Higher powers of t}}
+Put $L=(tQ-1)/(t-1)$, and note $s=t$. At each nonsingleton \eqref{pureoffset} gives $U_0'+z C'=\rho C^L$ for a nonzero constant $\rho$. Here $z=R(T)$ with
+\[
+ R=\Phi^m(T^{1/Q})
+   =\sum_{i=1}^m C^{(t^i-t)/(t-1)} U_0^{t^i}+C^{L-1} T .
+\]
+This is a polynomial of degree at most $(L-1)\ell/Q$. Hence
+\begin{equation}\label{pureiter}
+ U_0'+R C'=\rho C^L
+\end{equation}
+is an identity, by degrees at most $L\ell/Q<(te-1)/(t-1)$ since $\ell>Q$.
+
+Write $a_1=\deg C$, $b_1=\deg C'$ and $d_1=\deg U_0$. Then $d_1\le a_1+(a_1-b_1)/Q$. Indeed, if $d_1>a_1$ the unique highest term of $R$ is $C^{L-1-Q}U_0^Q$. So $\deg(R C')>\deg U_0'$ and \eqref{pureiter} gives $b_1+(L-1-Q)a_1+Qd_1=L a_1$.
+
+Put $\xi=-U_0'/C'$. We have $(R-\xi)C'=\rho C^L$ and
+\[
+ R-\Phi(R)=C^{L-1}\big(T-U_0^{tQ}-C^{tQ}T^t\big)
+\]
+by iteration. It follows that $C^{L-1}$ divides the polynomial
+\[
+ (C')^t(\xi-\Phi(\xi))=-U_0'(C')^{t-1}-(U_0 C'-C U_0')^t .
+\]
+Its degree is below $3ta_1$ since $d_1\le a_1+(a_1-b_1)/Q<2a_1$, while $L-1\ge t+t^2>3t$. Thus $\xi=\Phi(\xi)$. Substituting $\Phi^m(\xi)=\xi$ into \eqref{pureiter} gives
+\[
+ C'(T)\big(T-\xi(T)^Q\big)=\rho C(T).
+\]
+The fixed point equation prevents finite poles of $\xi$ where $C\ne0$. Consequently $C'$ cannot vanish there and \eqref{puretriple} rules out triples. Every finite zero of $T-\xi^Q$ is a zero of $C$ by the last display. At such a zero $T_0$, $z=\xi(T_0)$ satisfies $z^Q=T_0$ and $g_d(z)^t=z$ by the fixed point equation. Thus this root of $g_d(X)^t-X$ cannot support a pair. There is at least one such zero, by the observation about rational functions in Section~\ref{contact}. Lemma~\ref{loss} with no triples implies $n=2c-1$ and a unique singleton at zero. It follows that $T-\xi^Q$ has just one finite zero, namely zero, so the denominator of $\xi$ is constant and then $\xi=0$. The fixed point identity gives $U_0=0$, and we have $C(0)=0$. Again interpolation at more than $e$ slopes gives $G=XG_1$ and $G_1(0,Y)=0$, contradicting Lemma~\ref{centre}.

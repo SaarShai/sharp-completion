@@ -1,0 +1,139 @@
+\section{Periods and local contact}\label{contact}
+Suppose for a contradiction that $V$ is not affine additive. We use the following observations throughout. When working over $k(Y)$, distinct nodes always have distinct values of $L_P$.
+\topic{Translations}
+If a translation by $v$ maps more than $e$ points back into $V$, it preserves $V$. In fact $G(X+L_v,Y)-G(X,Y)$ takes the same value on the corresponding nodes by \eqref{node}, hence is constant in $X$. If the period group has more than $e$ elements, the polynomial
+\[
+ G(X+Z,Y)-G(X,Y)-G(Z,Y)+G(0,Y)
+\]
+vanishes at more than $e$ distinct $Z=L_v$. It is identically zero and \eqref{node} proves additivity.
+
+It follows in particular that $G_1$ must depend on $X$ for every $t\ge2$. Otherwise \eqref{ratio} allows at most $t-1$ translation vectors for all ordered pairs on a given good slope. The number of these pairs is at least $2(n-c)\ge2te-2$ since $m(m-1)\ge2(m-1)$ on a parallel of size $m$. Since $(2te-2)/(t-1)>e$, one vector is a period, giving at least $g>e$ periods as the slope varies.
+
+\topic{The one unpaired point}
+Suppose at some good slope all occupied parallels have size at most two. Since $2te-1\le n\le 2t\ell\le2te$, we have $\ell=e$ and all $c$ roots of $B(X,d)$ are occupied. Either there are $c$ pairs, or $n=2c-1$ and there are $c-1$ pairs and a singleton. In the latter case the singleton has projection zero. Indeed the roots sum to zero since $B$ has no $X^{c-1}$ term by \eqref{FG} and $c\ge3$. The sum counting occupied projections with multiplicities is also zero by our translation. Subtracting twice the first sum gives the assertion.
+
+\begin{lemma}[Counting singletons]\label{loss}
+At a good slope with $F(d)=1$ suppose $m_z\le s$ with $s\ge2$, and $m_z\ge3$ can occur at at most $b$ projections. If $L$ distinct roots of $G(X,d)^t-X$ support at most one point, then $L\le1+(s-2)b$. In particular, if $L\ge1+(s-1)b$, then $b=0$, $n=2c-1$ and the only root supporting fewer than two points is the singleton at zero.
+\end{lemma}
+\begin{proof}
+Count two points at each of at most $te$ roots, subtract at least $L$ and add at most $(s-2)b$. Apply the preceding observation in the equality case.
+\end{proof}
+
+\begin{lemma}[The origin]\label{centre}
+Suppose $n=2c-1$ and more than $e$ good slopes have $c-1$ pairs and one singleton. Then $0\in V$ and the singleton on every such slope is the origin. If $G_1(0,Y)=0$, there exists a bad slope. The same holds if every good slope has this pattern. In either situation the identity $XG_1=jG$ with $j\in k^\times$ is impossible.
+\end{lemma}
+\begin{proof}
+The polynomial $G(0,Y)$ vanishes at all the indicated slopes by \eqref{FG}, hence is identically zero. Use \eqref{node} to get $0\in V$. In either situation every line from zero to another point has bad slope, using \eqref{ratio} in the first. At any bad slope, every nonsingleton satisfies $G_1(z,d)=0$ by \eqref{offset} at order one. The proposed identity would imply $G(z,d)=0$ and therefore $z=0$. This central parallel would contain at least $(2c-1)-(c-1)=c$ points, excluded in Section~\ref{reduction}.
+\end{proof}
+
+\begin{lemma}[Pairs in characteristic two]\label{pairing}
+Suppose $p=2$, $e\ge2$ and every occupied parallel has at most two points on each of $g_*>e$ good slopes. When $t=2$ take $g_*=g$. Put $u=\deg_X G_1$. On each such slope there is a polynomial $K_d(X)$ of degree at most $c-g_*$ whose value on each pair is a fixed nonzero multiple of the pair offset. If $n=2c-1$, then $K_d(0)=0$.
+
+Suppose also $c-g_*+u<2e$. Then $n=2c-1$ and on each indicated slope
+\begin{equation}\label{binaryquotient}
+ X K_d^{t-1}G_1(X,d)^t=\eta_d G(X,d)^t,\qquad \eta_d\in k^\times .
+\end{equation}
+For $t\ge4$ this implies $G=XG_1$ identically.
+\end{lemma}
+\begin{proof}
+Write $\epsilon=2c-n\in\{0,1\}$. Adapting Sziklai's binary full-graph argument \cite{Sziklai}, put
+\[
+ R(X,Y)=X^\epsilon\prod_{P\in V}(X-L_P),\qquad
+ \beta=[X^c]B\in k^\times .
+\]
+At each indicated $d$, $R(X,d)=B(X,d)^2/\beta^2$. For $j>2$ the coefficient of $X^j$ in the difference before specialization has $Y$-degree at most $2c-j$ since $B^2=X^2F^{2t}+G^{2t}$. Thus its coefficients for $j>2c-g_*$ vanish identically, since $2c-g_*\ge c-1\ge3$. Differentiating in $Y$ gives $\deg_X R_Y\le2c-g_*$.
+
+Fix such a slope. Put $P(X)=B(X,d)$ and take $K_d=R_Y(X,d)/P(X)$. This is a polynomial since the roots at $d$ are paired after including the extra factor when $\epsilon=1$. Its degree is at most $c-g_*$. At an actual pair with projection $z$ and offset $h$ the product rule gives $K_d(z)=-hP'/\beta^2$. Indeed the other factors give $P'(z)^2/\beta^2$ after removing the pair, and $P'$ is a nonzero constant. When $\epsilon=1$, Lemma~\ref{centre} gives $X^2\mid R$ before specialization, so $K_d(0)=0$.
+
+Now suppose $c-g_*+u<2e$, and normalize $F(d)=1$. Equation \eqref{ratio} gives
+\[
+ K_d^{t-1}G_1(X,d)^t=\alpha+(P/X^\epsilon)M,\qquad \alpha\ne0 .
+\]
+Differentiating and multiplying by $X^\epsilon K_d$, modulo $P/X^\epsilon$, gives
+\[
+ \alpha X^\epsilon K_d'=P'MK_d .
+\]
+This holds identically by degrees. In fact
+\[
+ \deg M+\deg K_d\le t(\deg K_d+u)-te+\epsilon<te-\epsilon .
+\]
+For $t\ge4$ use $\deg K_d+u\le2e-1$. When $t=2$ we take all good slopes, as every occupied parallel there has at most two points. For this use of the lemma we take $g_*=g$, so $\deg K_d+u\le (e-2)+(e-1)$ by \eqref{good}.
+
+If $\epsilon=0$ a nonzero $M$ is impossible by the last derivative identity. Then $M=0$, so $K_d^{t-1}G_1(X,d)^t=\alpha$ and $K_d$ is constant. The common pair offset gives a translation interchanging all pairs, hence more than $e$ periods as the slope varies, a contradiction. If $\epsilon=1$, evaluation at zero in the product formula forces $M\ne0$, and degrees in the derivative identity make $M$ constant. Evaluating the product at zero gives $\alpha=M$ since $P=-X+G(X,d)^t$ and $G(0,d)=0$. This proves \eqref{binaryquotient}.
+
+Thus $G(X,d)/G_1(X,d)$ is a polynomial. More precisely, comparing multiplicities shows $K_d$ is a constant times $X$ times a $t$-th power, and the quotient is a constant times $X$ times a $(t-1)$-st power. Its inverse is a logarithmic derivative and has at most simple poles. For $t\ge4$ the quotient is therefore a constant times $X$. Comparing any nonzero monomial of $G(X,d)$ shows that this constant is one in characteristic two. Interpolation at $g_*>e$ slopes proves $G=XG_1$.
+\end{proof}
+
+\topic{The case $t=2$}
+Apply the lemma with $g_*=g$. We have $n=2c-1$. If $e$ is odd then $\deg_X G_1(X,d)=e-1$ and the quotient in the proof is linear at each good slope. Again $G=XG_1$, contrary to Lemma~\ref{centre}. Suppose $e$ even. Put $u_d=\deg_X G_1(X,d)$ at any good $d$. Equation \eqref{binaryquotient} gives
+\[
+ e-u_d=(\deg K_d+1)/2\le(e-1)/2,\qquad u_d>e/2.
+\]
+In particular $e\ge4$ since $u_d\le e-1$. Take the largest power $Q=2^m\ge2$ for which
+\[
+ G=U_0(T,Y)+X C(T,Y),\qquad T=X^Q .
+\]
+Such a largest power exists as $G_1$ depends on $X$ by the bound on $u_d$. The leading exponent $e$ is $0$ or $1$ modulo $Q$. It is even, so $Q\mid e$. At any good $d$ with $F(d)=1$, suppress the specialization, and write $U_0,C$ as polynomials in $T$, with primes denoting $T$-derivatives. Then $\deg U_0=e/Q$ and $\deg C=u_d/Q$. Also $C\mid U_0$ in $k[T]$ since $G/G_1$ is polynomial in $X$.
+
+At the $2e-1$ nonzero projections $z$, put $T=z^Q$. For the pair offset $h$ we have $h=H'_d(d)^2/C^2$. Comparing the order $Q$ in \eqref{offset} gives
+\[
+ U_0'+z C'=\frac{C^{2Q-2}}{H'_d(d)^{2Q-2}}
+ \left(\frac{H_d^{[Q]}(d)}{H'_d(d)} C-\hy{Q-1} C(T,d)\right).
+\]
+Here the last derivative precedes specialization. Iterating $z=(U_0+zC)^2$ gives
+\[
+ z=R(T)=\sum_{i=1}^m C^{2^i-2}U_0^{2^i}+C^{2Q-2}T .
+\]
+The degree of $R$ is $((Q-2)u_d+Qe)/Q$, from the summand $i=m$, since $e-u_d\ge Q$. Substitution of $R$ for $z$ gives an identity. Indeed the degree of the left side is at most $((2Q-1)e)/Q-1<2e-1$, and that of the right side is at most $((2Q-2)u_d+u)/Q<2e-1$ using $u\le e-1$ and $Q\le e$.
+
+Since $C^2\mid R$, we have $C^2\mid U_0'$, hence $U_0'=0$ by $2u_d>e$. If $C'\ne0$, differentiating $U_0=C(U_0/C)$ gives $\deg C'\ge(2u_d-e)/Q$. Thus
+\[
+ Q\deg(R C')\ge (Q-1)e+Q u_d>(2Q-2)u_d+u ,
+\]
+a contradiction. So both derivatives vanish at every good slope, hence identically since $g>e$. This contradicts maximality of $Q$.
+
+Henceforth $t\ge3$ and $G_1$ depends on $X$. The following elementary observation will be used after fixing a good slope $d$ and normalizing $F(d)=1$. For a power $q$ of $p$ and $r=P/Q\in k(T)$ in lowest terms, the polynomial $TQ^q-P^q$ has at least $q\deg Q+1$ distinct finite roots when $q>1$. Indeed its derivative is $Q^q$ and the two degrees being compared are distinct.
+
+\begin{lemma}[Local expansion]\label{local}
+At a parallel of size $m$ and slope $d$ put $s=s_d$, $g_d(X)=G(X,d)$ and $z=L_P(d)$. Then $m\le ts$ and
+\begin{equation}\label{congruence}
+ g_d(X)\equiv g_d(z)+\gamma (X-z)^s\pmod{(X-z)^m}
+\end{equation}
+for some scalar $\gamma$. At a bad slope with $g_d'\ne0$ we have $p\nmid s$. If $s=2$ and $g_d'\ne0$, then $g_d^{[j]}=0$ for $3\le j\le 2t$.
+\end{lemma}
+\begin{proof}
+Put $A_i(u)=G_i(z+au,d+u)$. The coefficient at order $s$ of \eqref{offset} represents $h^{1/t}$ by a polynomial of degree at most $s$ on the $m$ offsets, including zero. Raising to the $t$-th power and subtracting $h$ gives a nonzero polynomial of degree at most $ts$. Write $b_i$ for the coefficients of the representing polynomial when $s<m$, and set them to zero otherwise. Comparing each order below $m$ as a polynomial in $h$ of degree below $m$ gives
+\begin{equation}\label{jets}
+ u^i A_i(u)\equiv b_i H_d(d+u)\pmod{u^m}.
+\end{equation}
+In particular $g_d^{[i]}(z)=0$ for $1\le i<m$ except possibly $i=s$, as asserted.
+
+Write $R_d$ for the number of occupied parallels in direction $d$. Then $\sum_z(m_z-1)=n-R_d\ge te-1$. If $p\mid s$, differentiating \eqref{congruence} would give at least this many zeros counted with multiplicity of $g_d'$, of degree at most $\ell-1$. When $s=2$ and $g_d'\ne0$, $p$ is odd and there are at most $\ell-1$ nonsingleton parallels by the same congruence. For $3\le j\le t$, the derivative $g_d^{[j]}$ has at least
+\[
+ \sum_z(m_z-j)_+\ \ge\ te-1-(j-1)(\ell-1)>\ell-j
+\]
+zeros with multiplicity if nonzero. Hence all these derivatives vanish. In particular no exponent has a nonzero digit at the place $t$. This excludes the remaining derivatives through $2t$ since $p$ is odd.
+\end{proof}
+
+\begin{lemma}[A differential identity]\label{identity}
+For $t\ge3$,
+\[
+ G_1 G_2^{t-2}G_3\in k[X^p,Y^p].
+\]
+\end{lemma}
+\begin{proof}
+Fix a node and use the preceding notation. Let $T=A_1 A_2^{t-2}A_3$. At each crossing with $m\ge3$ its ordinary derivative has order at least $m-2$ at $u=0$, as follows.
+
+If $s\ge m$, the orders in \eqref{jets} give $\ord_0 T\ge t(m-2)\ge m-1$. If $3\le s<m$, multiplication gives
+\[
+ T\equiv b_1 b_2^{t-2}b_3 H_d(d+u)^t/u^{2t}
+ \pmod{u^{t(s-2)+m-s}} .
+\]
+The first term has zero derivative and the modulus has exponent at least $m-1$.
+
+For $s=1$, the order of $A_2$ is at least $m-2$. This suffices if $t\ge4$. When $t=3$ we have $m=3$, and the two nonzero offsets are negatives of one another. Adding their identities in \eqref{offset} gives order at least two for $A_2$.
+
+For $s=2$, we have orders at least one for $A_1$ and $m-3$ for $A_3$. Thus $\ord_0 T\ge m-2$, sufficient if $p\mid m-2$. Otherwise we need one extra order. It suffices that $g_d^{[m]}(z)=0$. Indeed the coefficient at order $m$ of \eqref{offset}, after replacing $h^{1/t}$ by $b_1h+b_2h^2$, then has degree below $m$ and $m$ roots. For $m>3$ its term in $h^3$ gives $\ord_0 A_3\ge m-2$. For $m=3$ this is just the assumed vanishing at $z$. If $g_d'\ne0$, the required vanishing follows from Lemma~\ref{local}. If $g_d'=0$ and $p$ is odd, $A_2(0)=0$ supplies the extra order directly. If $g_d'=0$ and $p=2$, $m$ is odd in the case still under consideration, so $g_d^{[m]}=0$.
+
+The required orders over the node sum to at least $n-1-\delta\ge te-3$, while the derivative has degree at most $t(e-2)-1$. Thus it vanishes identically. Writing $M=G_1G_2^{t-2}G_3$ and substituting $a=-B/f$ on each node, we find that $fM_Y-BM_X$ vanishes on all $n$ nodes and has $X$-degree at most $2te-2$ by $\deg_X M\le t(\ell-2)$. Since $\deg_X M_Y<t\ell=\deg_X B$ when $M_Y\ne0$, both partial derivatives vanish.
+\end{proof}

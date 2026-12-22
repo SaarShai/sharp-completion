@@ -1,0 +1,62 @@
+\section{The ternary case}\label{cubic}
+Suppose $t=3$ and $G_2\ne0$. We use $T=X^3$ and the notation of \eqref{cubshape}--\eqref{cubicrema}, so $r,V_0\in k(T^3,Y)$. Write $r=P/Q$ before specialization with coprime polynomials in $T^3,Y$. Here $q$ denotes $\max(\deg_T P,\deg_T Q)$. From $v=wr$ and $V_0=U_0-vr$ we have
+\[
+ Q\mid w,\qquad q\le(\ell-1)/3,\qquad Q V_0\in k[T,Y],
+ \qquad \deg_T (Q V_0)\le\ell/3+q .
+\]
+Choose $d$ as in Section~\ref{odd}. Degrees below are in $T$. All estimates allow specialized $P,Q$ to share a factor.
+
+Set $M_0=T-r^3$, $N_*=w^3M_0$, $\alpha=H'_d(d)^3\ne0$ and $\kappa_0=-\alpha$. Then $\Gamma=U_0^3+Tv^3+T^2w^3=V_0^3+w^3 M_0^2$. On the pairs avoiding $Q=0$, \eqref{pairdisc} says
+\begin{equation}\label{pairthree}
+ N_*(D y^2-c_2 y-R_1)=\kappa_0,\qquad
+ N_* y^3=\Gamma-V_0^3,\qquad y=\Gamma-r .
+\end{equation}
+At the retained pairs $w\ne0$ by $v=wr$ and $G_1(z,d)\ne0$. Every triple requires a zero of $w$ with $v\ne0$, hence a zero of $Q$ by $Qv=Pw$. There are at most $q/3$ distinct roots of $Q$, since $Q$ uses $T^3$. Each costs at most two in the sum in \eqref{budget}. Thus at least $3e-1-2q/3\ge (25\ell-7)/9>(8\ell-2)/3$ pairs remain. We give the three cases according to the coefficients before specialization. When a coefficient required nonzero in a case vanishes on specialization, the preceding case with that coefficient zero applies.
+
+\topic{Both $c_2$ and $R_1$ vanish}
+Multiply \eqref{pairthree} by $y$ to get
+\[
+ D(\Gamma-V_0^3)=\kappa_0(\Gamma-r).
+\]
+This is an identity. Clearing by $w^2 Q^3$ gives degree at most $\ell+2(\ell-2)/3+3q<(8\ell-2)/3$. Here $w^2D$ is polynomial of degree at most $2(\ell-2)/3$. Since $D\in k(T^3)$ and $\Gamma$ has degree three over $k(T^3)$ by its nonzero $T^2$ coefficient, comparison gives $D=\kappa_0$ and $V_0^3=r$. At every finite zero of $T-r^3$, $z=r(T)$ now satisfies $G(z,d)^3=z$ and $G_1(z,d)=0$. With $Q_*$ the reduced denominator of $r$ at $d$, this gives at least $3\deg Q_*+1$ roots supporting at most one point, and at most $\deg Q_*$ possible triples. Lemma~\ref{loss} forces $n=2c-1$, one singleton at zero and $Q_*$ constant. Thus $T-r^3$ has a unique root at zero, so $r=0$ and $V_0=0$. In this case $G(X,d)=X^2w$.
+
+\topic{The coefficient $c_2$ is nonzero}
+By \eqref{cubicrema}, $R_1=0$, $D$ is constant in $T$, and before specialization $w=A_0(T^3,Y)(T-r^3)$, since $w/(T-r^3)$ has zero $T$-derivative. Polynomiality of $w$ implies $A_0$ and $A_0 r^3$ are polynomials in $T$ over $k(Y)$ by their different residues. As $Q\mid w$, actually $Q^4\mid A_0$ there. Writing $A_0=Q^4 A_*$ gives
+\[
+ w=A_*Q(Q^3T-P^3),\qquad v=A_*P(Q^3T-P^3).
+\]
+The degrees in $Q^3T-P^3$ cannot cancel. Thus $4q\le(\ell-1)/3$. Multiply \eqref{pairthree} by $y^2$ to get
+\[
+ (D y-c_2)(\Gamma-V_0^3)=\kappa_0 y^2 .
+\]
+This is an identity, since after clearing by $Q^6$ the degree is at most $2\ell+6q\le2\ell+(\ell-1)/2<(8\ell-2)/3$ using $\deg(Q^3 c_2)\le3q$. Since $[T^2]\Gamma=w^3\ne0$ in the residue expansion and $r\in k(T^3)$, $y$ has degree three over $k(T^3)$. Comparing in $1,y,y^2$ gives $D=\kappa_0$, $c_2=D(r-V_0^3)$ and $c_2(r-V_0^3)=0$. This is impossible.
+
+\topic{The coefficient $R_1$ is nonzero}
+By \eqref{cubicrema}, $w_T=0$, $c_2=0$ and $D$ is constant in $T$. Thus $U_0,v,w$ belong to $k[T^3,Y]$. Put $B_0=-w^2 R_1$. The constant coefficient in $X$ of the discriminant of $H_2^*/W$, in its residue expansion, gives
+\[
+ D v^2+B_0=(v_Y-Mv)^2-w(U_0^{[2]}-M(U_0)_Y-N_0 U_0).
+\]
+In particular $B_0\in k[T^3]$ at $d$, of degree at most $2\ell/3$. Multiplying \eqref{pairthree} by $y$ and clearing by $w^3$ gives on the pairs
+\begin{equation}\label{cubicbig}
+ B_0 N_*(w\Gamma-v)+D\big[w^3\Gamma-(wU_0-v^2)^3\big]
+       -\kappa_0 w^2(w\Gamma-v)=0 .
+\end{equation}
+
+We need one cancellation in this polynomial. Modulo $w$ the left side equals $v^4(B_0+Dv^2)$, hence $v^4\gamma^2$ where $\gamma=v_Y-Mv$. Put $\eta=w_Y-Mw$. The sum of the two roots in the original abscissa variable $S$ is $(\eta z-\gamma)/w$ by the raw linear coefficient of $H_2^*/W$. For each root $s$, the first-order node equation gives
+\[
+ (v^3-Tw^3)s^3+ (U_0)_Y^3+T v_Y^3+T^2 w_Y^3-F'(d)^3\Gamma=\alpha s.
+\]
+Add the two equations. After clearing by $w^3$ we get
+\[
+ (v^3-Tw^3)(\eta^3 T-\gamma^3)
+  +2w^3\big((U_0)_Y^3+T v_Y^3+T^2 w_Y^3-F'(d)^3\Gamma\big)
+   =\alpha w^2(\eta\Gamma-\gamma).
+\]
+This holds identically by degrees at most $2\ell$. Reduce modulo $w^2$ and separate residues $0,1,2$ of $T$ modulo three. Since $w,v,\eta,\gamma$ use only $T^3$, the constant residue gives $w^2\mid v^3\gamma^3$. At every root this implies $w\mid v^4\gamma^2$. Thus the entire left side of \eqref{cubicbig} is divisible by $w$.
+
+After division by $w$ its degree is at most $8\ell/3-1$. Indeed the first term before division has degree at most $2\ell/3+(\ell-1)+(\deg w+\ell)$ and the other terms before division have degree at most $2\ell$. Since $w\ne0$ at the retained pairs, \eqref{cubicbig} holds identically. Dividing by $w^3$ gives
+\[
+ (B_0/w^2)w^3 M_0(V_0^3-r+w^3M_0^2)+D w^3M_0^2
+   =\kappa_0(V_0^3-r+w^3M_0^2).
+\]
+Compare in $1,M_0,M_0^2$ over $k(T^3)$. The coefficient at $M_0$ forces $V_0^3=r$ and the constant term then forces $(B_0/w^2)w^6 M_0^3=0$, impossible. Thus at every good slope retaining $w$, only the first case can occur. It gives $G(X,d)=X^2 w$ and one singleton at zero. Since $w$ has $Y$-degree at most $e-2$, the bound $g\ge e+3$ by itself may not give more than $e$ such specializations. But one such specialization forces $\deg_X G(X,d)=e$ by the pair count. Hence $e\equiv2\bmod 3$ and the leading coefficient of $w$ is a nonzero constant, so $w$ survives at every good slope. Interpolation gives $XG_1=2G$ and $G_1(0,Y)=0$, contrary to Lemma~\ref{centre}. This excludes $G_2\ne0$ in odd characteristic.

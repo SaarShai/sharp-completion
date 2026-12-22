@@ -1,0 +1,24 @@
+\newpage
+\topic{Guide to the argument}
+The polynomial $B$ of \cite{Shai} encodes all addable points. If $c$ is nonzero in the field, the only possible size is $N=2c-1$. In this case a second interpolation identity puts the singletons in each direction on a line through a common point. The counting argument in Appendix~\ref{invertible} then gives the two lines of the theorem. This case requires only the first part of Section~\ref{reduction}.
+
+When $c$ vanishes in the field, an ordinary derivative of $B$ is forced. The remaining terms are $t$-th powers for a characteristic power $t$. Taking roots gives a polynomial $G$ of degree at most $e=c/t$. The main task is to exclude a varying derivative $G_X$ in a nonadditive completion with no exceptional configuration. At the boundary, several degree arguments allow a single unpaired point. Its projection must be zero in a common system of coordinates. This fact yields a line of $c$ points and ultimately the second alternative of the theorem.
+
+Write $G_i$ for the $i$-th Hasse derivative in $X$, the coefficient of $h^i$ in $G(X+h,Y)$. Thus $G_1=G_X$, while $G_2$ retains information even in characteristic two. The proof uses the following cases. The degree of zero is $-\infty$.
+\smallskip
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{.22\linewidth}p{.59\linewidth}r@{}}
+\hline
+\textbf{Case} & \textbf{Argument} & \textbf{Sections}\\ \hline
+All sets & Interpolation, the boundary, translations, $t=2$ and local derivatives & \ref{reduction}--\ref{detsect}\\
+$G_2\ne0$, $p$ odd & A quadratic in the abscissa, a singular conic and small primes & \ref{odd}--\ref{cubic}\\
+$G_2\ne0$, $p=2$ & Contact along the two roots of the quadratic & \ref{binary}\\
+$G_2=0$ & A product over possible differences restricts the lower powers & \ref{norm}\\
+Intermediate powers & Relations in the abscissa and a discriminant identity at pairs & \ref{mixed}\\
+Only $0,1\bmod Q$ & Repeated substitution when $Q\ne t$ & \ref{pure}\\
+$Q=t$ & Matrix identities, a rational fixed point in characteristic two and local determinants in odd characteristic & \ref{matrix}--\ref{projective}\\ \hline
+\end{tabular}
+\end{center}
+Here $Q$ is the largest power of the characteristic through which the $X$-dependence of $G_1$ factors. It need not be a power of $t$. Auxiliary symbols (such as $C, H, K, k_0, s_d, d$) are occasionally reused locally within a section with a fresh explicit definition. Sections~\ref{planes} and \ref{recognition} give applications to partial graphs, grids and algorithms.
+\par\medskip

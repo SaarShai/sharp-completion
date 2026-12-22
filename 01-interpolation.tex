@@ -1,0 +1,93 @@
+\section{The polynomial at the threshold}\label{reduction}
+Assume $N\ge2c-1$ and $c\ge3$. Work first in a plane, choosing the vertical direction outside $\D$. We work over an algebraically closed field $k$. The next two paragraphs justify the reduction to this case. Use
+\[
+ L_P(Y)=aY-b\quad(P=(a,b)),\qquad f(Y)=\prod_{d\in\D}(Y-d).
+\]
+The values $L_P(d)$ index the parallels of slope $d$. We refer to the lines $X=L_P(Y)$ in the polynomial plane as nodes, with $P$ ranging over the relevant point set. A relation in $X,Y,S$ holds on a node if it holds identically after $X=L_P(Y)$ and $S=a$.
+\topic{Interpolation}
+There is a polynomial $B(X,Y)$ of total degree at most $\delta$ with
+\begin{equation}\label{interp}
+ B(L_P,Y)=-a f(Y)\qquad(P\in U).
+\end{equation}
+Start from zero. If the equation holds at $j$ nodes, put $M=\prod_{\rm old}(X-L_Q)$ and $A=-af-B(L_P,Y)$ at the next node. For $z=L_P(d)$ the polynomial
+\[
+ B(X,Y)+(X-z)\frac{f(Y)}{Y-d}
+\]
+is divisible by every $X-L_Q$ with $L_Q(d)=z$ among the old nodes, hence by their product. Evaluation at $L_P$ shows that $(Y-d)$ divides $A$ to at least their number. The abscissae are distinct, and each old node contributes at one slope. Thus $M(L_P,Y)$ divides $A$ and has degree $j$. Adding $M A/M(L_P,Y)$ preserves the degree bound. This proves existence, including when the correction has to vanish.
+
+Here $N\ge 2c-1>\delta$, so interpolation in the abscissae in the top homogeneous component gives $B_\delta=-XY^c$. In particular $\deg_X B\le c$. Uniqueness by interpolation in $X$ gives the same polynomial after adjoining any admissible point. Conversely two solutions of \eqref{interp} with different abscissae have joining slope in $\D$ by evaluation at their crossing. For equal abscissae and distinct ordinates their difference in the leading form has $Y$-degree $c$, and the other terms give smaller degrees since subtracting the two translates drops total degree. Thus $V$ is precisely the solution set and is the largest extension. Every outside solution is the intersection of two nonparallel prescribed lines through old points, using a noncollinear triple. There are finitely many such intersections, and every one has coordinates in the field of the old points. Thus field extension adds no solutions. Write $n=|V|$.
+
+\topic{Reduction in dimension}
+Every admissible point belongs to the affine span of $U$, since each joining vector is in the direction of a difference of old points. Restrict to this span and project by a matrix of two rows of independent indeterminates over $E$. The first row is nonzero on every nonzero original vector. In particular the projection is injective on the original space and all old abscissae are distinct. Every pair of independent original vectors stays independent, by specializing to a map sending that pair to a basis. Projected admissibility for any original point is therefore equivalent to original admissibility. We may work over the algebraic closure $k$ of the auxiliary field. Until the end of the proof $V$ denotes the entire completion in the auxiliary plane. If that completion is additive after translation, the span argument below will identify it with the image of the original completion. If $V=U$ in the plane and consists of two lines of $c$ points meeting in one point of $U$, then these collinearities lift and the original set has the same description. In that case choose the intersection as origin and the two lines as axes in the original space. Normalize the two sets $A,B_0$ of nonzero coordinates so both contain $1$. Since the nonaxial slopes are $-B_0/A$ and number $c-1=|A|=|B_0|$, we have $B_0/a=B_0$ for every $a\in A$. The stabilizer of $B_0$ in $E^\times$ has at most $|B_0|$ elements and contains $A$. Thus $A=B_0$ is a subgroup. Section~\ref{problem} gives the asserted condition on adjoining zero.
+
+\topic{A line with $c$ points}
+Suppose $n=2c-1$ and a line has $c$ points of $V$. In this case $V=U$. If $c$ is nonzero in $k$, Appendix~\ref{invertible} will give the two-line conclusion directly. Suppose instead that the characteristic $p$ divides $c$. Put this line at ordinate zero with abscissa set $A$, and put one outside point at $(0,1)$. All $c$ nonhorizontal directions occur from this point to $A$. For every other outside point $(u,v)$, the same is true, so $(u-A)/v=-A$. Thus $x\mapsto u+vx$ permutes $A$.
+
+The corresponding map $(x,y)\mapsto(u+vx,vy)$ preserves $V$. Indeed this map scales all differences by $v\ne0$, preserving directions and maximality. The image shares at least $c+1$ points with $V$, namely the $c$ points on the line and $(u,v)$. In a common chart with vertical missing, the two interpolating polynomials have $X$-degree at most $c$ and agree on $c+1$ nodes, so coincide. The maps indexed by the outside points therefore form a group of order $c-1$ (including the identity), acting on the abscissa line by $x\mapsto u+vx$. This is the stabilizer argument for a large line in a net, compare \cite[Section 2]{BGSY}. The group fixes the average $w$ of the images of $0$ over the group since $p\nmid c-1$. In coordinates centered at $w$ it acts by distinct scalings. Every orbit other than $\{w\}$ has size $c-1$, so $w\in A$ as $|A|=c$ and $c\ge3$. Now $u=(1-v)w$ puts all outside points on one line through $(w,0)$, as required.
+
+Thus in the case $p\mid c$ and $n=2c-1$ we may exclude a line of $c$ points. We also translate in this case so that the sum of all points is zero, possible since $n=-1$ in $k$. This condition persists under linear changes of coordinates. In particular the chart change $Y=d+1/Y'$, $X=X'/Y'$ on nodes sends $(a,b)$ to $(da-b,-a)$ on points.
+
+\topic{The characteristic and the first nonzero exponent}
+Write $\hx i B$ for the coefficient of $u^i$ in $B(X+u,Y)$, and similarly for other variables. A subscript $X$ or $Y$ denotes an ordinary derivative. At a crossing of $m$ nodes at $(z,d)$ the product argument gives
+\[
+ B(X,d)\equiv -(X-z) f'(d)\pmod{(X-z)^m}.
+\]
+Consequently $B(X,d)(B_X(X,d)+f'(d))$ vanishes to order at least $m$ at every occupied projection. Its first factor is nonzero by a secant of slope $d$. Its degree is at most $2c-1$. If $n\ge2c$, this forces $B_X=-f'$ by interpolation at the $\delta$ slopes. Comparing the leading coefficients gives $\delta=1$ in $k$. Thus when $c$ is nonzero in $k$ we must have $N=n=2c-1$. Appendix~\ref{invertible} treats precisely this case and uses only the interpolation and projection above.
+
+We may now assume $p>0$ and $p\mid c$. Then the degree of $B_X$ in $X$ is at most $c-2$. The product has degree at most $2c-2<n$, so $B_X=-f'$ holds also at the boundary.
+
+Some $X$-exponent exceeds one, since otherwise pair differences would give $f=(Y-d)f'$ at every slope. Let $t$ be the greatest power of $p$ dividing all exponents above one. Then $t\ge p$. At a node, comparison at orders $1\le i<t$ after shifting $Y$ in \eqref{interp} gives
+\[
+ (\hy i B)(L_P,Y)=a\big((f')^{[i-1]}-f^{[i]}\big).
+\]
+At every slope two nodes coincide with distinct abscissae. The parenthesis has degree below $\delta$ and vanishes there. Hence it is zero, and $\hy i B=0$ by node interpolation. The base-$p$ digit criterion gives $B\in k[X,Y^t]$. We use this criterion repeatedly. In characteristic $p$, $\binom{j}{i}$ is nonzero precisely when the digits of $i$ are individually bounded by those of $j$, as follows by expanding $(1+u)^j$ in powers of the factors $1+u^{p^r}$.
+
+It follows that $c=te$ for an integer $e\ge1$. Since $f'\in k[Y^t]$ and $f^{[i]}=0$ for $2\le i<t$, expansion in the basis $1,Y,\ldots,Y^{t-1}$ over $k[Y^t]$ gives
+\begin{equation}\label{FG}
+ B=-XF(Y)^t+G(X,Y)^t,\qquad f=YF(Y)^t+J(Y)^t.
+\end{equation}
+Here $F$ is monic of degree $e$, and $G,J$ have total degrees at most $e$. Write $\ell=\deg_X G$ and $G_i=\hx i G$. Then $G_1\ne0$ by the choice of $t$, and
+\begin{equation}\label{node}
+ G(L_P,Y)=-b^{1/t}F-a^{1/t}J\qquad(P\in V).
+\end{equation}
+In particular, if every nonconstant power of $X$ in $G$ is a power of $p$, the equations define an affine additive set. We call such a translate of an additive subgroup \emph{affine additive}. If $V$ fails to be affine additive then $e\ge2$.
+
+\topic{Good directions}
+For $d\in\D$ put $H_d=-J-d^{1/t}F$ and $s_d=\ord_d H_d$. We have $F(d)\ne0$ by separability. Define $W=FJ'-F'J$. We first verify $W\ne0$. Set $C=G_1^t$ and
+\[
+ I=f^t\hy t B+(-B)^t C-f^{t-1}B f^{[t]}.
+\]
+The order-$t$ coefficient of \eqref{interp} gives $I(L_P,Y)=0$. The only possible $X$-exponent in $I$ indivisible by $t$ is one, with coefficient $f^{t-1}W^t$. If $W=0$, every node root in $k(Y)$ has multiplicity at least $t$, yet $\deg_X I\le(t+1)c-t<tn$. Thus $I=0$. At each slope $d$ this would give $C(X,d)=0$ since $B(X,d)\ne0$. The degree in $Y$ of $C$ is at most $c-t$, a contradiction.
+
+Call $d$ good if $s_d=1$, equivalently if $W(d)\ne0$. Write $g$ for their number. The Wronskian has degree at most $2e-2$ and order at least $s_d-1$ at $d$, at least $s_d$ when $p\mid s_d$. In characteristic two $W=(FJ)'$ uses only $Y^2$. Therefore
+\begin{equation}\label{good}
+ g\ge(t-2)e+3,\qquad g\ge(t-1)e+2\ \text{ if }p=2.
+\end{equation}
+Each determined direction has at most $t\ell\le c$ occupied parallels, by the simple roots of $B(X,d)$. Also no line contains more than $c$ points, by projection in a different determined direction. Subtraction of \eqref{node} on a parallel through $P$ of slope $d$ gives, for every abscissa offset $h$ on the parallel and $z=L_P(d)$,
+\begin{equation}\label{offset}
+ \sum_{i\ge1}h^i u^i G_i(z+au,d+u)=h^{1/t}H_d(d+u).
+\end{equation}
+On a good slope this shows that $G_1(z,d)\ne0$ at every nonsingleton and
+\begin{equation}\label{ratio}
+ h^{t-1}G_1(z,d)^t=H'_d(d)^t\qquad(h\ne0).
+\end{equation}
+The ratios of nonzero offsets lie in $\F_t$, so every good parallel has at most $t$ points.
+
+\topic{Counting occupied parallels}
+At a determined slope $d$ write $m_z$ for the size on the parallel indexed by $z$ and $R_d$ for the number of occupied parallels. We use the bounds
+\begin{equation}\label{budget}
+ \sum_{z:\,m_z>0}(m_z-1)=n-R_d\ge te-1,\qquad
+ \#\{z:m_z\ge2\}\ge (te-1)/(t-1)\quad(d\text{ good}).
+\end{equation}
+Here the first inequality holds at every determined slope. We will call a projection with $m_z=2$ a pair, and one with $m_z\ge2$ a nonsingleton. For a good $d$ we often rescale $F,J,G$ by a common constant so that $F(d)=1$. Then every occupied $z$ satisfies $z=G(z,d)^t$, and $G(X,d)^t-X$ has at most $te$ distinct roots, all simple.
+
+\topic{The field and span}
+We show that proving affine additivity suffices. Translate so that $0\in V$, and put $k_0=\min_d|V\cap d|$. All occupied lines of a given direction have the same size. The scalars in $\F_t$ preserving $V$ by multiplication, together with zero, form a field $K$ of order $k_1$. Thus $k_0$ is a positive power of $k_1$. Since there is a good direction, $k_0\le t$.
+
+Suppose $k_0>k_1$, so $k_0\ge4$. A scalar $\lambda\in\F_t^\times\setminus K$ maps at most $e$ points of $V$ into $V$. Indeed, each match is a root of $G(\lambda X,Y)-\lambda G(X,Y)$ by \eqref{node}, and if the polynomial were zero the dilation would preserve $V$. On a good line through zero, for each nonzero point at least $k_0-k_1$ other points are obtained using such scalars, by \eqref{ratio}. Zero is a match for every scalar, so at most $e-1$ matches per scalar are nonzero. Thus
+\[
+ g(k_0-1)(k_0-k_1)\le (t-k_1)(e-1).
+\]
+This contradicts $g\ge(t-2)e+3$ and $k_0-k_1\ge2$. Hence $k_0=k_1$. This is the dilation argument of \cite{Shai} applied to an additive completion.
+
+In the auxiliary construction the points of $V$ belong to the rational function field, by the intersection argument. The scalars in $K$ belong to that field since $\lambda\in K^\times$ is the ratio of the abscissae of $\lambda P$ and $P$ for any nonzero $P\in V$. They are algebraic over $E$, hence in $E$ since a purely transcendental extension has no new algebraic constants. Projection along a minimum direction gives $n\le k_0 c$, so any proper affine $K$-subspace of $V$ has at most $c<N$ points. Thus $U$ spans the entire plane completion over $K$. Writing $\pi$ for the projection, $\aff_K\pi(U)=\pi(\aff_K U)$ since $K\subseteq E$. All incidences with directions in $\D$ are reflected, so the original completion equals $\aff_K U$ with the same minimum line size. This will prove Theorem~\ref{main} once we establish affine additivity.

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the working preprint."
+type: software
+title: "Completing finite point sets without new directions at the sharp bound"
+authors:
+  - family-names: Shai
+    given-names: Saar
+    orcid: "https://orcid.org/0009-0002-2266-7909"
+date-released: 2026-12-22
+repository-code: "https://github.com/SaarShai/sharp-completion"
+preferred-citation:
+  type: unpublished
+  title: "Completing finite point sets without new directions at the sharp bound"
+  authors:
+    - family-names: Shai
+      given-names: Saar
+      orcid: "https://orcid.org/0009-0002-2266-7909"
+  year: 2026
+  notes: "Working preprint"
+  url: "https://github.com/SaarShai/sharp-completion/blob/main/sharp-completion.pdf"

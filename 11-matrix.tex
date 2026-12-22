@@ -1,0 +1,75 @@
+\section{The remaining case \texorpdfstring{$Q=t$}{Q=t}}\label{matrix}
+It remains to exclude $G=U_0(X^t,Y)+X C(X^t,Y)$ with $C_T\ne0$, where $T=X^t$. The argument now needs the dependence on the direction. Put $Z=Y^t$, $w=-b$ for a point $(a,b)$ and write $P=(w,a)^{\mathsf T}$ as a column. Thus $L_P=w+aY$ and $T_P=w^t+a^t Z$. For vectors and matrices $A^{[j]}$ denotes entrywise powers, including inverse Frobenius powers. We continue to specify the variable for Hasse derivatives.
+
+\subsection{Two identities}
+By Section~\ref{detsect} with $b=t$, after common scaling by a nonzero rational function of $Y$ we have
+\begin{equation}\label{coord}
+ (F,-J)=(1,Y)M(Z),\qquad G=(1,Y)u(T,Z)+X C(T,Z),\qquad
+ u=(A,B_0)^{\mathsf T}.
+\end{equation}
+Here $M$ is invertible by the nonzero Wronskian, and $u,C$ are polynomial in $T$ over $k(Z)$. Scaling first by the inverse of a nonzero coefficient of $G_1$ gives such a representation. We may make further common changes of scale in $k(Z)^\times$.
+
+Write a prime for $Z$-differentiation and define
+\[
+ m=(1,Z)M^{[t]},\quad m'=(0,1)M^{[t]},\quad
+ \Gamma=A^t+Z B_0^t+T C^t,\quad
+ m M'M^{-1}=\lambda m+\rho m'.
+\]
+The rows $m,m'$ are independent. The ratio of the entries of $m$ has degree $e$ as a rational function of $Z$ since the original $F,J$ were coprime with maximum degree $e$. Thus a polynomial column of $Z$-degree less than $e$ annihilated by $m$ vanishes. This comparison also works over $k(T)$. Finally $\deg_T\Gamma=\ell$, since $\Gamma=G^t$.
+
+Comparison in $1,Y$ makes \eqref{node} equivalent to
+\begin{equation}\label{matnode}
+ M P^{[1/t]}=u+C P \qquad(T=T_P).
+\end{equation}
+In particular $mP=\Gamma$ and $m'P=B_0^t+a^t C^t$ on the node. Differentiating \eqref{matnode} in $Z$ along $T_P$ and multiplying by $m$ yields
+\begin{align}
+ m u_T+\Gamma C_T&=\rho C^{t+1},\label{mt}\\
+ m u_Z+\Gamma C_Z&=\lambda(m u+\Gamma C)+\rho(m'u+B_0^t C).\label{mz}
+\end{align}
+Indeed one first obtains the difference of the two sides of \eqref{mz} plus $a^t$ times the difference in \eqref{mt}. Each bracket has $T$-degree at most $\ell+\ell/t\le t\ell-2$ since $\ell\ge t+1$. Apply Lemma~\ref{linear} with $q=t$. A common scaling in $k(Z)^\times$ adds its logarithmic derivative to $\lambda$ and leaves $\rho$ unchanged.
+
+\begin{lemma}\label{rho}
+One has $\rho=1$. In any set of more than $e$ good slopes retaining $C_T\ne0$ in the original coefficients, there is a $d$ with the following property. Choose a regular normalization with $F(d)=1$. Put $U=A+dB_0$, $K=C$, both at $Z=d^t$. With primes now in $T$, there are rational functions $w_0,v_0\in k(T)$ such that
+\begin{equation}\label{scalars}
+ w_0^t=T-K/K',\qquad v_0^t=-U'/K',\qquad v_0=U+w_0 K,\qquad v_0'\ne0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let $b=\deg_T C>0$. The highest degrees in \eqref{mt} give $\rho\ne0$, $\ell+\deg_T C_T=(t+1)b$ and $\deg_T u\le(t+1)b/t$. Indeed in $\Gamma$ the terms $A^t$ and $Z B_0^t$ cannot cancel at a common degree in $T$ by independence of $1,Z$ over $k(Z^t)$, and $T C^t$ uses a different residue. Put
+\[
+ s=T-\rho C/C_T,\qquad \xi=-m u_T/C_T=A^t+Z B_0^t+s C^t .
+\]
+Both $s,\xi$ belong to $k(Z)(T^t)$. Indeed for $1\le i<t$ suppose inductively their earlier positive Hasse derivatives in $T$ vanish. Apply the Hasse product rule to $sC_T$ and $\xi C_T$. Only the two end terms survive in each case, so the $i$-th derivatives have denominator $C_T^2$, with numerator degrees at most $\max(2b-1,(2+1/t)b-2)<tb$. The identity $\partial_T^{[i]}\xi=C^t\partial_T^{[i]}s$ forces both to vanish. At a root of $C$ of multiplicity nonzero in the field, $s_T=0$ says $\rho$ equals that multiplicity in the field, by expanding $C/C_T$. Thus $\rho$ is a nonzero prime-field scalar, represented by an integer $1\le r<p$.
+
+Choose $d$ good with $C_T$ retained, using the original coefficients, and normalize as in Section~\ref{pure}. All coefficients in \eqref{coord} are regular at $Z=d^t$. Indeed the two summands in $a(Z)+Y b(Z)$, after replacing $Y$ by $(Y-d)+d$, have valuations in different classes modulo $t$. The matrix is invertible there by $W(d)\ne0$. Since $m=(F^t,-J^t)$ and $f(d)=0$, now $m=(1,d)$, and \eqref{mt} becomes
+\begin{equation}\label{scalar}
+ U'+(U^t+T K^t)K'=r K^{t+1},\qquad K'\ne0.
+\end{equation}
+The same degree and Hasse argument at this slope, or specialization of $s,\xi$, gives
+\[
+ w_0^t=T-r K/K',\qquad v_0^t=-U'/K',\qquad v_0=U+w_0 K .
+\]
+Write $w_0=D/B$ in lowest terms in $k(T)$, $E_0=Bv_0$, and $N_0=T B^t-D^t$. The polynomial $N_0$ is squarefree with derivative $B^t$. Let $M_0=\deg N_0\ge t\deg B+1$ and $a_0=\deg K$. The identity $K'/K=r B^t/N_0$ gives, by comparing residues at finite places,
+\begin{equation}\label{factorK}
+ K=N_0^r H^p,\qquad K'=r N_0^{r-1}H^p B^t,\qquad U'=-r N_0^{r-1} H^p E_0^t
+\end{equation}
+for a polynomial $H$. Degree comparison in \eqref{scalar} gives $\deg U\le a_0+M_0/t-\deg B$. If $E_0\ne0$ the last equation of \eqref{factorK} gives
+\begin{equation}\label{heightE}
+ \deg E_0+\deg B
+ \le (M_0+M_0/t-1)/t+(1-1/t)\deg B < 2M_0/t.
+\end{equation}
+
+Differentiating $v_0=U+w_0K$ gives
+\[
+ v_0'=(w_0-v_0^t)K'+w_0'K .
+\]
+If $r\ge2$, the polynomial $B^2 v_0'$ is divisible by $N_0$ by \eqref{factorK}, yet $B^2v_0'=BE_0'-B'E_0$ has degree below $M_0$ by \eqref{heightE}. Hence $v_0'=0$ in this case.
+
+For any $r$, consider a specialization with $v_0'=0$. After division by $K'$ the derivative identity gives $w_0=v_0^t$ at all roots of $N_0$ since $K/K'=N_0/(r B^t)$. At each such root $T$, $z=w_0(T)$ would satisfy $z^t=T$ and
+\[
+ G(z,d)^t=U(T)^t=v_0(T)^t=z,\qquad K(T)=0 .
+\]
+These $M_0$ distinct roots support at most one point each. But every triple requires $K'(T)=0$ and $K(T)\ne0$ by \eqref{puretriple} and \eqref{ratio}, hence $B(T)=0$ by \eqref{factorK}. Since $M_0\ge t\deg B+1$, Lemma~\ref{loss} gives $n=2c-1$, $\deg B=0$, $M_0=1$ and a singleton at zero. Thus $D=0$, $w_0=0$ and $K(0)=0$. Also $E_0$ is constant by \eqref{heightE}, so $v_0=U$ is constant and is zero by evaluation at $T=0$.
+
+If this occurs at more than $e$ good slopes retaining $C_T$, interpolation in the original coefficients gives $G=XG_1$ and $G_1(0,Y)=0$, contrary to Lemma~\ref{centre}. The specialized $K,U$ agree for every regular scaling with $F(d)=1$, as they depend only on the specialized $G$. There are more than $e$ available slopes by Section~\ref{pure}. Hence $r=1$ and every indicated set of slopes contains a $d$ with $v_0'\ne0$.
+\end{proof}

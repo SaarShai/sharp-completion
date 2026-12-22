@@ -1,0 +1,47 @@
+\section{When the second derivative vanishes}\label{norm}
+We have reduced the proof to $G_2=0$, $t\ge3$ and $G_1$ nonconstant in $X$. Take $Q$ to be the largest power of $p$ such that $G_1\in k[X^Q,Y]$. Since $(G_1)_X=2G_2=0$, $Q\ge p$. In characteristic two the exponents of $G$ are $0,1$ modulo four by $G_2=0$, so $Q\ge4$. In the rest of the proof until Section~\ref{matrix}, use
+\[
+ T=X^Q,\qquad C(T,Y)=G_1,\qquad a=\deg_T C,\qquad u=Qa,\qquad
+ L_i=\frac{ti-1}{t-1}.
+\]
+In general $L_i$ is a rational number used only for degree bounds. We have $C_T\ne0$ by maximality. We also have $g>2e$. This follows from \eqref{good} for $t\ge4$ and from \eqref{stronggood} with $b=3$ when $t=3$, since $G_2=0$ then excludes the residue two modulo three.
+
+\begin{lemma}[The lower powers]\label{normlemma}
+We have
+\begin{equation}\label{lower}
+ G=U_0(T,Y)+\sum_{i\in I} X^i C_i(T,Y),\qquad
+ 1\in I\subseteq\{1,p,p^2,\ldots,Q/p\},\qquad C_1=C .
+\end{equation}
+Every $C_i$ listed is nonzero and $\deg_T C_i\le L_i a$. If $i_0=\min(I\setminus\{1\})$ exists, then $L_{i_0}u\le\ell-i_0$.
+\end{lemma}
+\begin{proof}
+Induct on increasing powers $i$ of $p$ below $Q$. For $i=1$ the assertion $G_i=C_i(T,Y)$ and the degree bound hold by definition. Allow a zero coefficient during the induction. Suppose that the assertions hold for all earlier powers $r<i$. In any monomial of $G$, a positive digit at position $r$ then forces that exponent to be $r$ modulo $Q$. Indeed it contributes a nonzero monomial to $G_r$ by the digit criterion. Thus all nonzero Hasse indices below $i$ are powers of $p$, and $G_i$ uses $X$ only through $X^i$.
+
+At a good slope $d$ and nonsingleton $z$, let $h$ be a nonzero offset from a fixed point. By comparing orders one and $i$ in \eqref{offset}, and putting $w=1/h$, we obtain
+\begin{equation}\label{normeq}
+\begin{aligned}
+ w^{t-1}&=C(T,d)^t/H'_d(d)^t,\\
+ G_i(z,d)&=\frac{H_d^{[i]}(d)}{H'_d(d)}C(T,d) w^{i-1}
+   -\sum_{r<i} C_r^{[i-r]}(T,d) w^{i-r},\qquad T=z^Q .
+\end{aligned}
+\end{equation}
+Brackets denote Hasse derivatives in $Y$. Indeed an $X$-shift in the lower coefficients affects $T$ first at order $Q$.
+
+Replace $z$ by an indeterminate $X$ and take the product of the differences between the two sides of the second equation over all $t-1$ roots of the first. This product is invariant under multiplication of $w$ by the $(t-1)$-st roots of unity and thus uses $w$ only through $w^{t-1}$. After substitution it is polynomial in $X^i$ of degree at most
+\[
+ \frac{t-1}{i}\max(\ell,L_i u)<te-1 .
+\]
+Indeed, counting $w$ with $X$-degree $tu/(t-1)$, the terms on the right have degree at most $L_i u$, since $L_r+t(i-r)/(t-1)=L_i$. Also $i\ge2$ and $(t-1)L_i u/i=(t-1/i)u<t(e-1)$ since $u\le\ell-1$.
+
+At a nonsingleton the first equation has $t-1$ distinct nonzero roots, and each lifts uniquely as a power series in $X^i-z^i$ by its nonzero derivative in $w$. The $m_z-1$ distinct nonzero offsets give that many distinct vanishing factors. Thus the product has order at least $m_z-1$. The bound \eqref{budget} forces it to vanish identically.
+
+It follows that $G_i(X,d)$ belongs to a separable extension of $k(T)$ by \eqref{normeq}. It also belongs to $k(X)$, purely inseparable over $k(T)$, hence is polynomial in $T$. Its $T$-degree is at most $L_i a$ since otherwise the leading term in the product cannot cancel. These conclusions hold before specialization by $g>e$ and the $Y$-degree bound. This proves the induction. The digit criterion now gives \eqref{lower}.
+
+If $i_0$ exists, take a good slope retaining both the $T$-degree of $C$ and a nonzero $C_{i_0}$, using $g>2e$. Divide $F,J,G$ by a coefficient of $C$ nonzero at $d$. By \eqref{xy} the new $C$ has coefficients in $k(Y^p)$, so $C^{[i_0-1]}=0$. The same product argument in \eqref{normeq}, which applies after this regular scaling, gives
+\[
+ C_{i_0}(T,d)^{t-1}=\text{const}\cdot C(T,d)^{ti_0-1}
+\]
+with nonzero constant. Consequently $L_{i_0}u\le\ell-i_0$.
+\end{proof}
+
+The next section excludes every intermediate index $i_0>1$. The problem with a single lower power is treated from Section~\ref{pure} onward.

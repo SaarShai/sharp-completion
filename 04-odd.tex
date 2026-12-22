@@ -1,0 +1,122 @@
+\section{Odd characteristic and the slope quadratic}\label{odd}
+Assume $p$ odd and $G_2\ne0$. We will exclude this case in Sections~\ref{odd}--\ref{cubic}. Use $x=X^p$, $T=X^t$ and $Z=Y^t$. We write $A=aS^2+bS+c_0$ for the primitive quadratic of Lemma~\ref{primitive}. Its monic form $A/a$ equals $H_2^*/(WG_2)$. For a fixed $Y$, the coefficient of $S$ in this form is linear in $X$ over $k(T,Y)$ and the constant coefficient is at most quadratic. Write $F^{[2]}=M F'+N_0F$ and similarly for $J$, with the same coefficients in $k(Y)$. Brackets on scalar functions denote Hasse derivatives in $Y$ unless explicitly specified otherwise.
+
+\begin{lemma}[Shape of the quadratic]\label{shape}
+Over $k(x,Y)$ we have
+\[
+ G=V_0+w(X-r)^j,\qquad 2\le j\le p-1,\qquad 0\ne w\in k[x,Y].
+\]
+The discriminant of $A/a$ in $S$ has the form
+\begin{equation}\label{disc}
+ \Delta=D(X-r)^2+E_1(X-r)+L,\quad E_1 L=0.
+\end{equation}
+Here $L=0$ unless $j=2$, and $E_1=0$ unless $j=(p+1)/2$.
+\end{lemma}
+\begin{proof}
+Suppose first that $p\ge5$. Set $h=G_1$ and here use a prime for $X$-differentiation. Since $h'=2G_2\ne0$ and $h''=6G_3$, Lemma~\ref{identity} shows $hh''/(h')^2\in k(x,Y)$. Hence $(h/h')'\in k(x,Y)$ and $h/h'=\alpha X+\beta$ over that field. If $\alpha=0$, iteration would give $\partial_X^p h=\beta^{-p}h$, impossible. For $r=-\beta/\alpha$, comparison of the powers of $X-r$ in $(X-r)h'=h/\alpha$ shows that $h$ is a single such power. Its exponent is between one and $p-2$ since $h$ is a derivative. This proves the assertion for $G$, with $w$ the coefficient of $X^j$ in the residue expansion over $k[x,Y]$. For $p=3$ the same form follows by completing the square.
+
+Put $l=X-r$, $\sigma=S-r_Y$. Direct expansion of $H_2^*/(WG_2)$ gives
+\[
+ \sigma^2+A_1 l\sigma + B_1 l^2+C_1 l+R_1 l^{2-j},
+\]
+where
+\[
+\begin{aligned}
+ A_1&=\frac{2(w_Y/w-M)}{j-1},&
+ B_1&=\frac{w^{[2]}-M w_Y-N_0w}{\binom j2 w},\\
+ C_1&=-\frac{r_{YY}}{j-1},&
+ R_1&=\frac{V_0^{[2]}-M(V_0)_Y-N_0 V_0}{\binom j2 w}.
+\end{aligned}
+\]
+For $j>2$, $l^{2-j}=l^{p+2-j}/(x-r^p)$ forces $R_1=0$, by the quadratic degree bound over $k(x,Y)$. The derivative under $\partial_Y+S\partial_X$ of the monic quadratic is a scalar multiple of itself over $k(T,Y)$ since that derivative kills $A$ by the proof of Lemma~\ref{primitive}. Comparing the coefficient at $\sigma$ with no $l$ gives $C_1=2r_{YY}$. Thus $C_1=0$ unless $2j\equiv1\bmod p$. This proves \eqref{disc} with $D=A_1^2-4B_1$, $E_1=-4C_1$ and $L=-4R_1$, except for $E_1 L=0$ in characteristic three.
+
+\topic{The extra identity in characteristic three}
+Write $G=U_0+Xv+X^2w$, where $U_0,v,w\in k[x,Y]$. By Lemma~\ref{identity}, $G_1G_2G_3$ is a cube, after dividing by the nonzero cube $w^{t-3}$. The zero cube is allowed here. Consequently the coefficients of $X,X^2$ in $(v-Xw)w((U_0)_x+Xv_x+X^2 w_x)$ vanish. Thus $wv_x=vw_x$ and $w(U_0)_x=vv_x$, giving
+\begin{equation}\label{cubshape}
+ r=v/w,\qquad V_0=U_0-v^2/w,\qquad r,V_0\in k(x^3,Y).
+\end{equation}
+Moreover $G_1G_2G_3=-w^2w_x(x-r^3)$. Hence $0=(w^2w_x)_Y=w^3(w_Y/w)_x$ in characteristic three. Both $\mu=w_Y/w$ and $\nu=w^{[2]}/w$ belong to $k(x^3,Y)$, the latter by differentiating $\mu$ in $Y$.
+
+Set $a_1=\mu-M$, $b_1=\nu-M\mu-N_0$, $c_2=r^{[2]}$, $\lambda=w_x/w$ and $D_*=x-r^3$. The monic quadratic is $\sigma^2-a_1 l\sigma+b_1l^2+c_2l+R_1$. Its discriminant is $D l^2-c_2l-R_1$ with $D=a_1^2-b_1$. Write $F^{[3]}=M_3F'+N_3 F$ and similarly for $J$. Omitting the constant term in $\sigma$, the third determinant divided by $Ww$ is
+\[
+ \lambda l^2\sigma^3+\mu\sigma^2+(c_2+(M_3-\nu)l)\sigma .
+\]
+For example, $w(x+S^3u^3,Y+u)$ contributes $w_x S^3$ at order three. Modulo the monic quadratic the $\sigma$-coefficient of $\sigma^3$ is its discriminant. The quadratic divides the third determinant. Comparing the $\sigma$-coefficient of the remainder in the basis $1,l,l^2$ yields
+\begin{equation}\label{cubicrema}
+ \lambda R_1=0,\qquad (1-D_*\lambda)c_2=0,\qquad
+ (1+D_*\lambda)D+M_3-N_0-M^2=0 .
+\end{equation}
+In particular $c_2R_1=0$. This finishes the proof.
+\end{proof}
+
+\topic{Specializing a slope}
+Take a good $d$ for which $w$ stays nonzero as a polynomial. This is possible by \eqref{good} since the $Y$-degree is below $e$. Normalize $F(d)=1$. The rational functions above specialize since $r$ can be read from the coefficients of $G$ using $w$, and $W(d)\ne0$. Also $a$ survives since it divides $WG_2$. Write
+\[
+ \Gamma(T)=G(X,d)^t,\qquad H(T)=G_1(X,d)^t,\qquad
+ \kappa=H'_d(d)^t,\qquad k_0=(t-1)/2.
+\]
+Here $\deg_T\Gamma\le\ell$, $\deg_T H\le\ell-1$, and $z=\Gamma(z^t)$ at each occupied projection $z$. We use $T=z^t$ when evaluating an identity on projections. The Frobenius map is injective, so distinct projections give distinct values of $T$.
+
+The coefficients $w$ and $wr^{j-1}$ are polynomials in $x$ of $X$-degree at most $\ell-j$ and $\ell-1$, respectively. Thus poles of $r$ exclude at most $(\ell-1)/(p(j-1))$ projections. At any other nonsingleton, $G_1(z,d)=jw(z-r)^{j-1}\ne0$ forces $G_2(z,d)\ne0$. Such a projection is a pair by Lemma~\ref{local}. The two distinct abscissae are the roots of the monic quadratic. With $y=\Gamma-r$, we obtain from their difference and \eqref{ratio}
+\begin{equation}\label{pairdisc}
+ H (D y^2+E_1 y+L)^{k_0}=\kappa,\qquad
+ y^t=T-r^t,\qquad H y^t=j(\Gamma-V_0^t).
+\end{equation}
+These are equalities at the indicated pairs. When $r$ involves $x$ and $t>p$, $r$ here is evaluated at $x=z^p$. In the following interpolation arguments we make explicit which expressions are polynomials in $T$.
+
+\begin{lemma}[A singular conic]\label{singular}
+If $t\ge9$ in odd characteristic then the homogeneous conic obtained from
+$\qs(T,Z;S,R)=\sum q_{ij}(T,Z)S^iR^j$ in \eqref{conic} is singular.
+\end{lemma}
+\begin{proof}
+Let $\mu$ be the total degree of the content of $H_2^*$. Each coefficient of $H_2^*$ has total degree in $X,Y$ at most $3e-3$. The distinct residues used in the proof of Lemma~\ref{primitive} show $\deg_{T,Z}q_{ij}\le(3e-3-\mu)/t$. Let $M_0\ge n-\mu$ count the nodes whose linear factors do not divide the content. On each of these the primitive equation holds identically.
+
+At a crossing with $m$ such nodes, each of their abscissae $u$ gives
+\[
+ \qs(z^t+u^t h,d^t+h;u,z-du)=0 .
+\]
+When $jt+2<m$, the coefficient of $h^j$ is identically zero as a polynomial in $u$. It is a sum of powers $u^{it}$ times quadratics in $u$, with disjoint exponents. Hence for $m\ge3$ all coefficients of the restriction to $R=z-dS$ vanish at $(z^t,d^t)$ to order at least $\lceil(m-2)/t\rceil$. The determinant of the symmetric matrix of the homogeneous conic vanishes to at least this order. Indeed take this line to a coordinate line, so the corresponding two-by-two principal block vanishes modulo that power of the maximal ideal. Every determinant term uses an entry of the block.
+
+Along each retained node, in the variable $Z$ the determinant has at least
+\[
+ (M_0-1-\delta)/t\ge(te-\mu-3)/t>3(3e-3-\mu)/t
+\]
+zeros with multiplicity, since all other retained nodes cross it. This exceeds its degree. It thus vanishes identically on each retained node. Since $\mu\le3e-3$ and $t\ge9$, $M_0$ exceeds the $T$-degree. Hence the determinant itself is zero.
+\end{proof}
+
+A singular conic factors into lines over the algebraic closure of $k(T,Z)$. After $R=X-YS$, the discriminant of $A/a$ is a square of a linear polynomial in the formal variable $X$ over an algebraic closure of $k(T,Y)$. This remains true over an algebraic closure of $k(x,Y)$, where the formal quadratic is read off before extension using independence of $1,X,X^2$ over $k(x,Y)$. Since $E_1 L=0$, we get $E_1=0$ and $D L=0$. These identities persist on specialization.
+
+\begin{lemma}\label{simplezero}
+If $q>1$ is a power of $p$, $1\le j<q$, $p\nmid j$ and $A\in k(T)^\times$, then $T^j+A^q$ has a simple nonzero finite zero.
+\end{lemma}
+\begin{proof}
+Write $A=P/Q$ in lowest terms. The degrees in $T^j Q^q+P^q$ cannot cancel. If zero is a root, its order is $j$ and the degree is at least $q$. Every nonzero root is simple by differentiation.
+\end{proof}
+
+\begin{lemma}[Constant or square discriminant]\label{squaredisc}
+If $t\ge5$ is odd, then at every good specialization retaining $w\ne0$ with $E_1=0$ and $DL=0$ we have $D\ne0$, $n=2c-1$, one singleton at zero, $r=V_0=0$ and $G(X,d)=wX^j$.
+\end{lemma}
+\begin{proof}
+There are at least $te-1-(t-1)(\ell-1)/(p(j-1))>3\ell$ pairs in \eqref{pairdisc}, by \eqref{budget}. Thus the discriminant survives. The coefficients of $a^2\Delta=b^2-4ac_0$ as a quadratic in $X$ over $k[T]$ have $T$-degrees at most $2\ell/t$, by \eqref{conic}.
+
+If $D=0$, then $j=2$, $\Delta=L\in k(T)$ and
+\[
+ H(a^2 L)^{k_0}=\kappa a^{t-1}
+\]
+holds identically in $T$ by degrees below $2\ell$. Now $a(X^t)$ divides $w(X^p)$ by $G_2=w$ and $W(d)\ne0$. The rational function $T-r(X^p)^t$ is $T$ minus a $p$-th power in $k(T)$, so it has a finite simple zero. There $H/a^{t-1}=2(w^t/a^{t-1})(T-r^t)$ vanishes. Since $a^2L$ is polynomial, this contradicts the identity after division by $a^{t-1}$.
+
+If $D\ne0$, comparison in $X$ gives $D,r\in k(T)$ since $\Delta=D(X-r)^2$. Write $r=P/Q$ in lowest terms, $q=\max(\deg P,\deg Q)\le(\ell-1)/(t(j-1))$. Put $R_0=T-r^t$. Multiply \eqref{pairdisc} by $y$ to get
+\[
+ H D^{k_0} R_0=\kappa(\Gamma-r).
+\]
+Clearing by $a^{t-1} Q^t$ gives degrees at most $\ell+(t-1)\ell/t+tq<3\ell$, hence this is an identity. At a finite zero of $R_0$, the polynomial $a(X^t)$ locally divides $w(X^p)(X-r)^{j-2}$. The order of $X-r(X^t)$ there is one. The orders of $a$ and $w$ in $X$ are multiples of $p$ and $j-2<p$, so $a$ divides $w$ locally. Consequently $H D^{k_0}$ is regular there and $\Gamma=r$.
+
+The polynomial $T Q^t-P^t$ has at least $t\deg Q+1$ distinct roots. Each gives $z=r(T)$ with $z^t=T$, $G(z,d)^t=z$ and $G_1(z,d)=0$. These roots support at most one point each, while triples are possible only at poles of $r$. Lemma~\ref{loss} with $b=\deg Q$ and $s=t$ gives $n=2c-1$, $Q$ constant, and a single deficient root at $z=0$. Thus $T-r^t$ has just one finite zero, necessarily $T=0$. Its derivative is one, hence $r=0$. In particular $V_0$ is a polynomial in $X^p$. The identity just obtained now gives
+\[
+ D^{k_0}=\frac{\kappa}{j}\frac{\Gamma}{w^t T^j},\qquad
+ \frac{\Gamma}{w^t}=T^j+(V_0/w)^t .
+\]
+The last summand is a $p$-th power in $k(T)$. If $V_0\ne0$, Lemma~\ref{simplezero} gives order one on the right of the first equation at a nonzero finite place. This is impossible since $k_0>1$. Hence $V_0=0$.
+\end{proof}
+
+For odd $t\ge9$ Lemmas~\ref{singular} and \ref{squaredisc} therefore give $XG_1=jG$ and $G_1(0,Y)=0$ on every good specialization retaining $w$. There are at least $g-(e-j)>e$ such slopes, so these identities hold globally. This contradicts Lemma~\ref{centre}. We next treat the smaller odd powers.
